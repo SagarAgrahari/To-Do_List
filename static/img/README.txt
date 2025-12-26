@@ -1,0 +1,1 @@
+Place your logo image here and name it logo.png (or update base.html to match your filename). Recommended size: ~200x200px (PNG with transparent background).

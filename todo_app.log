@@ -1,0 +1,1783 @@
+INFO 2025-12-26 13:59:30,635 database Database connection established successfully
+INFO 2025-12-26 13:59:30,655 database Database initialized successfully
+INFO 2025-12-26 13:59:32,055 database Database connection established successfully
+INFO 2025-12-26 13:59:32,056 database Database initialized successfully
+INFO 2025-12-26 13:59:36,584 database Database connection established successfully
+INFO 2025-12-26 13:59:36,588 database Retrieved 0 tasks
+INFO 2025-12-26 13:59:36,589 views Index page loaded with 0 tasks
+INFO 2025-12-26 13:59:43,357 views Add task page loaded
+INFO 2025-12-26 13:59:56,064 database Database connection established successfully
+INFO 2025-12-26 13:59:56,078 database Task created successfully with ID: 1
+INFO 2025-12-26 13:59:56,081 database Database connection established successfully
+INFO 2025-12-26 13:59:56,082 database Retrieved task with ID: 1
+INFO 2025-12-26 13:59:56,082 views Task created successfully via API: ID 1
+INFO 2025-12-26 13:59:57,776 database Database connection established successfully
+INFO 2025-12-26 13:59:57,777 database Retrieved 1 tasks
+INFO 2025-12-26 13:59:57,778 views Index page loaded with 1 tasks
+INFO 2025-12-26 14:00:03,039 views Add task page loaded
+INFO 2025-12-26 14:00:14,891 database Database connection established successfully
+INFO 2025-12-26 14:00:14,907 database Task created successfully with ID: 2
+INFO 2025-12-26 14:00:14,909 database Database connection established successfully
+INFO 2025-12-26 14:00:14,909 database Retrieved task with ID: 2
+INFO 2025-12-26 14:00:14,909 views Task created successfully via API: ID 2
+INFO 2025-12-26 14:00:16,504 database Database connection established successfully
+INFO 2025-12-26 14:00:16,505 database Retrieved 2 tasks
+INFO 2025-12-26 14:00:16,506 views Index page loaded with 2 tasks
+INFO 2025-12-26 14:00:29,033 database Database connection established successfully
+INFO 2025-12-26 14:00:29,035 database Retrieved 2 tasks
+INFO 2025-12-26 14:00:29,035 views Index page loaded with 2 tasks
+INFO 2025-12-26 14:00:31,075 database Database connection established successfully
+INFO 2025-12-26 14:00:31,078 database Retrieved 2 tasks
+INFO 2025-12-26 14:00:31,079 views Index page loaded with 2 tasks
+INFO 2025-12-26 19:07:38,646 database Database connection established successfully
+INFO 2025-12-26 19:07:38,650 database Database initialized successfully
+INFO 2025-12-26 19:07:39,474 database Database connection established successfully
+INFO 2025-12-26 19:07:39,475 database Database initialized successfully
+INFO 2025-12-26 19:07:53,032 database Database connection established successfully
+INFO 2025-12-26 19:07:53,033 database Retrieved 2 tasks
+INFO 2025-12-26 19:07:53,034 views Index page loaded with 2 tasks
+INFO 2025-12-26 19:07:58,214 database Database connection established successfully
+INFO 2025-12-26 19:07:58,221 database Task with ID 1 deleted successfully
+INFO 2025-12-26 19:07:58,223 views Task 1 deleted successfully via API
+INFO 2025-12-26 19:07:59,821 database Database connection established successfully
+INFO 2025-12-26 19:07:59,824 database Retrieved 1 tasks
+INFO 2025-12-26 19:07:59,828 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:08:02,672 database Database connection established successfully
+INFO 2025-12-26 19:08:02,674 database Retrieved task with ID: 2
+INFO 2025-12-26 19:08:02,675 views Edit task page loaded for task 2
+INFO 2025-12-26 19:08:06,890 database Database connection established successfully
+INFO 2025-12-26 19:08:06,891 database Retrieved task with ID: 2
+INFO 2025-12-26 19:08:06,891 database Database connection established successfully
+INFO 2025-12-26 19:08:06,892 database Database connection established successfully
+INFO 2025-12-26 19:08:06,892 database Retrieved task with ID: 2
+INFO 2025-12-26 19:08:06,899 database Task with ID 2 updated successfully
+INFO 2025-12-26 19:08:06,902 database Database connection established successfully
+INFO 2025-12-26 19:08:06,903 database Retrieved task with ID: 2
+INFO 2025-12-26 19:08:06,903 views Task 2 updated successfully via API
+INFO 2025-12-26 19:08:08,618 database Database connection established successfully
+INFO 2025-12-26 19:08:08,620 database Retrieved 1 tasks
+INFO 2025-12-26 19:08:08,621 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:09:05,375 database Database connection established successfully
+INFO 2025-12-26 19:09:05,380 database Task with ID 2 deleted successfully
+INFO 2025-12-26 19:09:05,381 views Task 2 deleted successfully via API
+INFO 2025-12-26 19:09:07,458 database Database connection established successfully
+INFO 2025-12-26 19:09:07,458 database Retrieved 0 tasks
+INFO 2025-12-26 19:09:07,458 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:09:17,167 views Add task page loaded
+INFO 2025-12-26 19:09:52,180 database Database connection established successfully
+INFO 2025-12-26 19:09:52,186 database Task created successfully with ID: 3
+INFO 2025-12-26 19:09:52,188 database Database connection established successfully
+INFO 2025-12-26 19:09:52,190 database Retrieved task with ID: 3
+INFO 2025-12-26 19:09:52,191 views Task created successfully via API: ID 3
+INFO 2025-12-26 19:09:53,891 database Database connection established successfully
+INFO 2025-12-26 19:09:53,896 database Retrieved 1 tasks
+INFO 2025-12-26 19:09:53,897 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:10:13,908 database Database connection established successfully
+INFO 2025-12-26 19:10:13,912 database Retrieved task with ID: 3
+INFO 2025-12-26 19:10:13,913 views Edit task page loaded for task 3
+INFO 2025-12-26 19:10:17,361 database Database connection established successfully
+INFO 2025-12-26 19:10:17,363 database Retrieved task with ID: 3
+INFO 2025-12-26 19:10:17,363 database Database connection established successfully
+INFO 2025-12-26 19:10:17,364 database Database connection established successfully
+INFO 2025-12-26 19:10:17,365 database Retrieved task with ID: 3
+INFO 2025-12-26 19:10:17,371 database Task with ID 3 updated successfully
+INFO 2025-12-26 19:10:17,374 database Database connection established successfully
+INFO 2025-12-26 19:10:17,375 database Retrieved task with ID: 3
+INFO 2025-12-26 19:10:17,375 views Task 3 updated successfully via API
+INFO 2025-12-26 19:10:19,351 database Database connection established successfully
+INFO 2025-12-26 19:10:19,353 database Retrieved 1 tasks
+INFO 2025-12-26 19:10:19,353 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:14:54,407 database Database connection established successfully
+INFO 2025-12-26 19:14:54,408 database Database initialized successfully
+INFO 2025-12-26 19:15:10,706 database Database connection established successfully
+INFO 2025-12-26 19:15:10,708 database Database initialized successfully
+INFO 2025-12-26 19:15:11,995 database Database connection established successfully
+INFO 2025-12-26 19:15:11,996 database Database initialized successfully
+INFO 2025-12-26 19:15:18,325 database Database connection established successfully
+INFO 2025-12-26 19:15:18,326 database Database initialized successfully
+INFO 2025-12-26 19:16:23,058 database Database connection established successfully
+INFO 2025-12-26 19:16:23,059 database Database initialized successfully
+INFO 2025-12-26 19:16:23,174 database Database connection established successfully
+INFO 2025-12-26 19:16:23,175 database Database initialized successfully
+INFO 2025-12-26 19:16:23,175 database Database connection established successfully
+INFO 2025-12-26 19:16:23,785 database Database connection established successfully
+INFO 2025-12-26 19:16:23,795 database Database connection established successfully
+INFO 2025-12-26 19:16:23,796 database Database initialized successfully
+INFO 2025-12-26 19:16:23,796 database Database connection established successfully
+INFO 2025-12-26 19:16:23,882 database Database connection established successfully
+INFO 2025-12-26 19:16:23,888 database Database connection established successfully
+INFO 2025-12-26 19:16:23,889 database Database initialized successfully
+INFO 2025-12-26 19:16:23,889 database Database connection established successfully
+INFO 2025-12-26 19:16:23,947 database Database connection established successfully
+INFO 2025-12-26 19:16:23,957 database Database connection established successfully
+INFO 2025-12-26 19:16:23,958 database Database initialized successfully
+INFO 2025-12-26 19:16:23,959 database Database connection established successfully
+INFO 2025-12-26 19:16:24,003 database Database connection established successfully
+INFO 2025-12-26 19:16:24,012 database Database connection established successfully
+INFO 2025-12-26 19:16:24,012 database Database initialized successfully
+INFO 2025-12-26 19:16:24,013 database Database connection established successfully
+INFO 2025-12-26 19:16:24,020 database Database connection established successfully
+INFO 2025-12-26 19:16:24,026 database Task created successfully with ID: 4
+INFO 2025-12-26 19:16:24,028 database Database connection established successfully
+INFO 2025-12-26 19:16:24,032 database Task created successfully with ID: 5
+INFO 2025-12-26 19:16:24,065 database Database connection established successfully
+INFO 2025-12-26 19:16:24,075 database Database connection established successfully
+INFO 2025-12-26 19:16:24,075 database Database initialized successfully
+INFO 2025-12-26 19:16:24,076 database Database connection established successfully
+INFO 2025-12-26 19:16:24,083 database Database connection established successfully
+INFO 2025-12-26 19:16:24,089 database Task created successfully with ID: 6
+INFO 2025-12-26 19:16:24,122 database Database connection established successfully
+INFO 2025-12-26 19:16:24,131 database Database connection established successfully
+INFO 2025-12-26 19:16:24,132 database Database initialized successfully
+INFO 2025-12-26 19:16:24,132 database Database connection established successfully
+INFO 2025-12-26 19:16:24,170 database Database connection established successfully
+INFO 2025-12-26 19:16:24,180 database Database connection established successfully
+INFO 2025-12-26 19:16:24,180 database Database initialized successfully
+INFO 2025-12-26 19:16:24,181 database Database connection established successfully
+INFO 2025-12-26 19:16:24,189 database Database connection established successfully
+INFO 2025-12-26 19:16:24,195 database Task created successfully with ID: 7
+INFO 2025-12-26 19:16:24,230 database Database connection established successfully
+INFO 2025-12-26 19:16:24,238 database Database connection established successfully
+INFO 2025-12-26 19:16:24,239 database Database initialized successfully
+INFO 2025-12-26 19:16:24,239 database Database connection established successfully
+INFO 2025-12-26 19:16:24,247 database Database connection established successfully
+INFO 2025-12-26 19:16:24,253 database Task created successfully with ID: 8
+INFO 2025-12-26 19:16:24,288 database Database connection established successfully
+INFO 2025-12-26 19:16:24,296 database Database connection established successfully
+INFO 2025-12-26 19:16:24,296 database Database initialized successfully
+INFO 2025-12-26 19:16:24,298 database Database connection established successfully
+INFO 2025-12-26 19:16:24,336 database Database connection established successfully
+INFO 2025-12-26 19:16:24,344 database Database connection established successfully
+INFO 2025-12-26 19:16:24,345 database Database initialized successfully
+INFO 2025-12-26 19:16:24,345 database Database connection established successfully
+INFO 2025-12-26 19:16:24,353 database Database connection established successfully
+INFO 2025-12-26 19:16:24,359 database Task created successfully with ID: 9
+INFO 2025-12-26 19:16:24,397 database Database connection established successfully
+INFO 2025-12-26 19:16:24,406 database Database connection established successfully
+INFO 2025-12-26 19:16:24,406 database Database initialized successfully
+INFO 2025-12-26 19:16:24,408 database Database connection established successfully
+INFO 2025-12-26 19:16:24,454 database Database connection established successfully
+INFO 2025-12-26 19:16:24,463 database Database connection established successfully
+INFO 2025-12-26 19:16:24,464 database Database initialized successfully
+INFO 2025-12-26 19:16:24,464 database Database connection established successfully
+INFO 2025-12-26 19:16:24,472 database Database connection established successfully
+INFO 2025-12-26 19:16:24,474 database Database connection established successfully
+INFO 2025-12-26 19:16:24,484 database Database connection established successfully
+INFO 2025-12-26 19:16:24,484 database Database initialized successfully
+INFO 2025-12-26 19:16:24,485 database Database connection established successfully
+INFO 2025-12-26 19:16:24,492 database Database connection established successfully
+INFO 2025-12-26 19:16:24,498 database Task created successfully with ID: 10
+INFO 2025-12-26 19:16:24,500 database Database connection established successfully
+INFO 2025-12-26 19:16:24,500 database Retrieved task with ID: 10
+INFO 2025-12-26 19:16:24,502 database Database connection established successfully
+INFO 2025-12-26 19:16:24,511 database Database connection established successfully
+INFO 2025-12-26 19:16:24,511 database Database initialized successfully
+INFO 2025-12-26 19:16:24,512 database Database connection established successfully
+INFO 2025-12-26 19:16:24,520 database Database connection established successfully
+INFO 2025-12-26 19:16:24,525 database Task created successfully with ID: 11
+INFO 2025-12-26 19:16:24,527 database Database connection established successfully
+INFO 2025-12-26 19:16:24,528 database Database connection established successfully
+INFO 2025-12-26 19:16:24,528 database Retrieved task with ID: 11
+INFO 2025-12-26 19:16:24,534 database Task with ID 11 updated successfully
+INFO 2025-12-26 19:16:24,536 database Database connection established successfully
+INFO 2025-12-26 19:16:24,536 database Retrieved task with ID: 11
+INFO 2025-12-26 19:16:24,539 database Database connection established successfully
+INFO 2025-12-26 19:16:24,548 database Database connection established successfully
+INFO 2025-12-26 19:16:24,549 database Database initialized successfully
+INFO 2025-12-26 19:16:24,550 database Database connection established successfully
+INFO 2025-12-26 19:16:24,558 database Database connection established successfully
+INFO 2025-12-26 19:16:24,564 database Task created successfully with ID: 12
+INFO 2025-12-26 19:16:24,566 database Database connection established successfully
+INFO 2025-12-26 19:16:24,571 database Task with ID 12 deleted successfully
+INFO 2025-12-26 19:16:24,574 database Database connection established successfully
+WARNING 2025-12-26 19:16:24,574 database Task with ID 12 not found
+INFO 2025-12-26 19:16:24,576 database Database connection established successfully
+INFO 2025-12-26 19:16:24,584 database Database connection established successfully
+INFO 2025-12-26 19:16:24,584 database Database initialized successfully
+INFO 2025-12-26 19:16:24,586 database Database connection established successfully
+INFO 2025-12-26 19:16:24,626 database Database connection established successfully
+INFO 2025-12-26 19:16:24,635 database Database connection established successfully
+INFO 2025-12-26 19:16:24,635 database Database initialized successfully
+INFO 2025-12-26 19:16:24,636 database Database connection established successfully
+INFO 2025-12-26 19:16:24,674 database Database connection established successfully
+INFO 2025-12-26 19:18:13,188 database Database connection established successfully
+INFO 2025-12-26 19:18:13,188 database Database initialized successfully
+INFO 2025-12-26 19:18:30,234 database Database connection established successfully
+INFO 2025-12-26 19:18:30,236 database Database initialized successfully
+INFO 2025-12-26 19:18:30,362 database Database connection established successfully
+INFO 2025-12-26 19:18:30,364 database Database initialized successfully
+INFO 2025-12-26 19:18:30,364 database Database connection established successfully
+INFO 2025-12-26 19:18:30,457 database Database connection established successfully
+INFO 2025-12-26 19:18:30,463 database Task created successfully with ID: 13
+INFO 2025-12-26 19:18:30,465 database Database connection established successfully
+INFO 2025-12-26 19:18:30,465 database Retrieved task with ID: 13
+INFO 2025-12-26 19:18:30,467 views Task created successfully via API: ID 13
+INFO 2025-12-26 19:18:30,471 database Database connection established successfully
+INFO 2025-12-26 19:18:30,483 database Database connection established successfully
+INFO 2025-12-26 19:18:30,484 database Database initialized successfully
+INFO 2025-12-26 19:18:30,484 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,491 views Task creation failed: Title is required
+INFO 2025-12-26 19:18:30,495 database Database connection established successfully
+INFO 2025-12-26 19:18:30,503 database Database connection established successfully
+INFO 2025-12-26 19:18:30,504 database Database initialized successfully
+INFO 2025-12-26 19:18:30,505 database Database connection established successfully
+ERROR 2025-12-26 19:18:30,511 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 19:18:30,515 database Database connection established successfully
+INFO 2025-12-26 19:18:30,524 database Database connection established successfully
+INFO 2025-12-26 19:18:30,524 database Database initialized successfully
+INFO 2025-12-26 19:18:30,525 database Database connection established successfully
+INFO 2025-12-26 19:18:30,534 database Database connection established successfully
+INFO 2025-12-26 19:18:30,535 database Retrieved 0 tasks
+INFO 2025-12-26 19:18:30,535 views Retrieved 0 tasks via API
+INFO 2025-12-26 19:18:30,536 database Database connection established successfully
+INFO 2025-12-26 19:18:30,546 database Database connection established successfully
+INFO 2025-12-26 19:18:30,546 database Database initialized successfully
+INFO 2025-12-26 19:18:30,547 database Database connection established successfully
+INFO 2025-12-26 19:18:30,554 database Database connection established successfully
+INFO 2025-12-26 19:18:30,559 database Task created successfully with ID: 14
+INFO 2025-12-26 19:18:30,562 database Database connection established successfully
+INFO 2025-12-26 19:18:30,568 database Task created successfully with ID: 15
+INFO 2025-12-26 19:18:30,570 database Database connection established successfully
+INFO 2025-12-26 19:18:30,571 database Retrieved 2 tasks
+INFO 2025-12-26 19:18:30,571 views Retrieved 2 tasks via API
+INFO 2025-12-26 19:18:30,574 database Database connection established successfully
+INFO 2025-12-26 19:18:30,583 database Database connection established successfully
+INFO 2025-12-26 19:18:30,583 database Database initialized successfully
+INFO 2025-12-26 19:18:30,584 database Database connection established successfully
+INFO 2025-12-26 19:18:30,592 database Database connection established successfully
+INFO 2025-12-26 19:18:30,597 database Task created successfully with ID: 16
+INFO 2025-12-26 19:18:30,600 database Database connection established successfully
+INFO 2025-12-26 19:18:30,601 database Retrieved task with ID: 16
+INFO 2025-12-26 19:18:30,601 views Retrieved task 16 via API
+INFO 2025-12-26 19:18:30,603 database Database connection established successfully
+INFO 2025-12-26 19:18:30,613 database Database connection established successfully
+INFO 2025-12-26 19:18:30,613 database Database initialized successfully
+INFO 2025-12-26 19:18:30,614 database Database connection established successfully
+INFO 2025-12-26 19:18:30,622 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,623 database Task with ID 999 not found
+WARNING 2025-12-26 19:18:30,623 views Task 999 not found via API
+INFO 2025-12-26 19:18:30,625 database Database connection established successfully
+INFO 2025-12-26 19:18:30,633 database Database connection established successfully
+INFO 2025-12-26 19:18:30,634 database Database initialized successfully
+INFO 2025-12-26 19:18:30,636 database Database connection established successfully
+INFO 2025-12-26 19:18:30,643 database Database connection established successfully
+INFO 2025-12-26 19:18:30,649 database Task created successfully with ID: 17
+INFO 2025-12-26 19:18:30,652 database Database connection established successfully
+INFO 2025-12-26 19:18:30,653 database Retrieved task with ID: 17
+INFO 2025-12-26 19:18:30,653 database Database connection established successfully
+INFO 2025-12-26 19:18:30,654 database Database connection established successfully
+INFO 2025-12-26 19:18:30,654 database Retrieved task with ID: 17
+INFO 2025-12-26 19:18:30,659 database Task with ID 17 updated successfully
+INFO 2025-12-26 19:18:30,661 database Database connection established successfully
+INFO 2025-12-26 19:18:30,662 database Retrieved task with ID: 17
+INFO 2025-12-26 19:18:30,662 views Task 17 updated successfully via API
+INFO 2025-12-26 19:18:30,664 database Database connection established successfully
+INFO 2025-12-26 19:18:30,674 database Database connection established successfully
+INFO 2025-12-26 19:18:30,675 database Database initialized successfully
+INFO 2025-12-26 19:18:30,675 database Database connection established successfully
+INFO 2025-12-26 19:18:30,683 database Database connection established successfully
+INFO 2025-12-26 19:18:30,688 database Task created successfully with ID: 18
+INFO 2025-12-26 19:18:30,691 database Database connection established successfully
+INFO 2025-12-26 19:18:30,692 database Retrieved task with ID: 18
+INFO 2025-12-26 19:18:30,692 database Database connection established successfully
+INFO 2025-12-26 19:18:30,693 database Database connection established successfully
+INFO 2025-12-26 19:18:30,693 database Retrieved task with ID: 18
+INFO 2025-12-26 19:18:30,698 database Task with ID 18 updated successfully
+INFO 2025-12-26 19:18:30,701 database Database connection established successfully
+INFO 2025-12-26 19:18:30,701 database Retrieved task with ID: 18
+INFO 2025-12-26 19:18:30,702 views Task 18 updated successfully via API
+INFO 2025-12-26 19:18:30,703 database Database connection established successfully
+INFO 2025-12-26 19:18:30,713 database Database connection established successfully
+INFO 2025-12-26 19:18:30,714 database Database initialized successfully
+INFO 2025-12-26 19:18:30,714 database Database connection established successfully
+INFO 2025-12-26 19:18:30,724 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,724 database Task with ID 999 not found
+WARNING 2025-12-26 19:18:30,726 views Update failed: Task 999 not found
+INFO 2025-12-26 19:18:30,727 database Database connection established successfully
+INFO 2025-12-26 19:18:30,737 database Database connection established successfully
+INFO 2025-12-26 19:18:30,738 database Database initialized successfully
+INFO 2025-12-26 19:18:30,738 database Database connection established successfully
+INFO 2025-12-26 19:18:30,746 database Database connection established successfully
+INFO 2025-12-26 19:18:30,751 database Task created successfully with ID: 19
+INFO 2025-12-26 19:18:30,754 database Database connection established successfully
+INFO 2025-12-26 19:18:30,759 database Task with ID 19 deleted successfully
+INFO 2025-12-26 19:18:30,759 views Task 19 deleted successfully via API
+INFO 2025-12-26 19:18:30,762 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,763 database Task with ID 19 not found
+INFO 2025-12-26 19:18:30,765 database Database connection established successfully
+INFO 2025-12-26 19:18:30,773 database Database connection established successfully
+INFO 2025-12-26 19:18:30,775 database Database initialized successfully
+INFO 2025-12-26 19:18:30,776 database Database connection established successfully
+INFO 2025-12-26 19:18:30,785 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,785 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 19:18:30,785 views Delete failed: Task 999 not found
+INFO 2025-12-26 19:18:30,787 database Database connection established successfully
+INFO 2025-12-26 19:18:30,797 database Database connection established successfully
+INFO 2025-12-26 19:18:30,798 database Database initialized successfully
+INFO 2025-12-26 19:18:30,798 database Database connection established successfully
+INFO 2025-12-26 19:18:30,807 database Database connection established successfully
+INFO 2025-12-26 19:18:30,809 database Database connection established successfully
+INFO 2025-12-26 19:18:30,818 database Database connection established successfully
+INFO 2025-12-26 19:18:30,819 database Database initialized successfully
+INFO 2025-12-26 19:18:30,819 database Database connection established successfully
+INFO 2025-12-26 19:18:30,827 database Database connection established successfully
+INFO 2025-12-26 19:18:30,832 database Task created successfully with ID: 20
+INFO 2025-12-26 19:18:30,833 database Database connection established successfully
+INFO 2025-12-26 19:18:30,835 database Retrieved task with ID: 20
+INFO 2025-12-26 19:18:30,837 database Database connection established successfully
+INFO 2025-12-26 19:18:30,845 database Database connection established successfully
+INFO 2025-12-26 19:18:30,845 database Database initialized successfully
+INFO 2025-12-26 19:18:30,846 database Database connection established successfully
+INFO 2025-12-26 19:18:30,855 database Database connection established successfully
+INFO 2025-12-26 19:18:30,860 database Task created successfully with ID: 21
+INFO 2025-12-26 19:18:30,862 database Database connection established successfully
+INFO 2025-12-26 19:18:30,862 database Database connection established successfully
+INFO 2025-12-26 19:18:30,863 database Retrieved task with ID: 21
+INFO 2025-12-26 19:18:30,874 database Task with ID 21 updated successfully
+INFO 2025-12-26 19:18:30,876 database Database connection established successfully
+INFO 2025-12-26 19:18:30,877 database Retrieved task with ID: 21
+INFO 2025-12-26 19:18:30,878 database Database connection established successfully
+INFO 2025-12-26 19:18:30,888 database Database connection established successfully
+INFO 2025-12-26 19:18:30,888 database Database initialized successfully
+INFO 2025-12-26 19:18:30,889 database Database connection established successfully
+INFO 2025-12-26 19:18:30,897 database Database connection established successfully
+INFO 2025-12-26 19:18:30,902 database Task created successfully with ID: 22
+INFO 2025-12-26 19:18:30,904 database Database connection established successfully
+INFO 2025-12-26 19:18:30,909 database Task with ID 22 deleted successfully
+INFO 2025-12-26 19:18:30,911 database Database connection established successfully
+WARNING 2025-12-26 19:18:30,912 database Task with ID 22 not found
+INFO 2025-12-26 19:18:30,913 database Database connection established successfully
+INFO 2025-12-26 19:18:30,923 database Database connection established successfully
+INFO 2025-12-26 19:18:30,923 database Database initialized successfully
+INFO 2025-12-26 19:18:30,924 database Database connection established successfully
+INFO 2025-12-26 19:18:30,933 database Database connection established successfully
+INFO 2025-12-26 19:18:30,934 database Retrieved 0 tasks
+INFO 2025-12-26 19:18:30,934 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:18:30,977 database Database connection established successfully
+INFO 2025-12-26 19:18:30,986 database Database connection established successfully
+INFO 2025-12-26 19:18:30,987 database Database initialized successfully
+INFO 2025-12-26 19:18:30,987 database Database connection established successfully
+INFO 2025-12-26 19:18:30,993 views Add task page loaded
+INFO 2025-12-26 19:18:30,998 database Database connection established successfully
+INFO 2025-12-26 19:21:59,239 database Database connection established successfully
+INFO 2025-12-26 19:21:59,240 database Database initialized successfully
+INFO 2025-12-26 19:22:11,586 database Database connection established successfully
+INFO 2025-12-26 19:22:11,588 database Database initialized successfully
+INFO 2025-12-26 19:22:18,698 database Database connection established successfully
+INFO 2025-12-26 19:22:18,699 database Database initialized successfully
+INFO 2025-12-26 19:22:28,991 database Database connection established successfully
+INFO 2025-12-26 19:22:28,992 database Database initialized successfully
+INFO 2025-12-26 19:22:29,120 database Database connection established successfully
+INFO 2025-12-26 19:22:29,121 database Database initialized successfully
+INFO 2025-12-26 19:22:29,121 database Database connection established successfully
+INFO 2025-12-26 19:22:29,164 database Database connection established successfully
+INFO 2025-12-26 19:22:29,170 database Task created successfully with ID: 23
+INFO 2025-12-26 19:22:29,172 database Database connection established successfully
+INFO 2025-12-26 19:22:29,172 database Retrieved task with ID: 23
+INFO 2025-12-26 19:22:29,172 views Task created successfully via API: ID 23
+INFO 2025-12-26 19:22:29,174 database Database connection established successfully
+INFO 2025-12-26 19:22:29,184 database Database connection established successfully
+INFO 2025-12-26 19:22:29,185 database Database initialized successfully
+INFO 2025-12-26 19:22:29,185 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,192 views Task creation failed: Title is required
+INFO 2025-12-26 19:22:29,198 database Database connection established successfully
+INFO 2025-12-26 19:22:29,205 database Database connection established successfully
+INFO 2025-12-26 19:22:29,207 database Database initialized successfully
+INFO 2025-12-26 19:22:29,208 database Database connection established successfully
+ERROR 2025-12-26 19:22:29,215 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 19:22:29,218 database Database connection established successfully
+INFO 2025-12-26 19:22:29,228 database Database connection established successfully
+INFO 2025-12-26 19:22:29,229 database Database initialized successfully
+INFO 2025-12-26 19:22:29,229 database Database connection established successfully
+INFO 2025-12-26 19:22:29,237 database Database connection established successfully
+INFO 2025-12-26 19:22:29,237 database Retrieved 0 tasks
+INFO 2025-12-26 19:22:29,239 views Retrieved 0 tasks via API
+INFO 2025-12-26 19:22:29,240 database Database connection established successfully
+INFO 2025-12-26 19:22:29,250 database Database connection established successfully
+INFO 2025-12-26 19:22:29,250 database Database initialized successfully
+INFO 2025-12-26 19:22:29,251 database Database connection established successfully
+INFO 2025-12-26 19:22:29,259 database Database connection established successfully
+INFO 2025-12-26 19:22:29,264 database Task created successfully with ID: 24
+INFO 2025-12-26 19:22:29,267 database Database connection established successfully
+INFO 2025-12-26 19:22:29,272 database Task created successfully with ID: 25
+INFO 2025-12-26 19:22:29,275 database Database connection established successfully
+INFO 2025-12-26 19:22:29,277 database Retrieved 2 tasks
+INFO 2025-12-26 19:22:29,277 views Retrieved 2 tasks via API
+INFO 2025-12-26 19:22:29,280 database Database connection established successfully
+INFO 2025-12-26 19:22:29,291 database Database connection established successfully
+INFO 2025-12-26 19:22:29,291 database Database initialized successfully
+INFO 2025-12-26 19:22:29,292 database Database connection established successfully
+INFO 2025-12-26 19:22:29,300 database Database connection established successfully
+INFO 2025-12-26 19:22:29,305 database Task created successfully with ID: 26
+INFO 2025-12-26 19:22:29,309 database Database connection established successfully
+INFO 2025-12-26 19:22:29,310 database Retrieved task with ID: 26
+INFO 2025-12-26 19:22:29,310 views Retrieved task 26 via API
+INFO 2025-12-26 19:22:29,312 database Database connection established successfully
+INFO 2025-12-26 19:22:29,320 database Database connection established successfully
+INFO 2025-12-26 19:22:29,321 database Database initialized successfully
+INFO 2025-12-26 19:22:29,321 database Database connection established successfully
+INFO 2025-12-26 19:22:29,331 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,332 database Task with ID 999 not found
+WARNING 2025-12-26 19:22:29,332 views Task 999 not found via API
+INFO 2025-12-26 19:22:29,334 database Database connection established successfully
+INFO 2025-12-26 19:22:29,344 database Database connection established successfully
+INFO 2025-12-26 19:22:29,346 database Database initialized successfully
+INFO 2025-12-26 19:22:29,346 database Database connection established successfully
+INFO 2025-12-26 19:22:29,355 database Database connection established successfully
+INFO 2025-12-26 19:22:29,360 database Task created successfully with ID: 27
+INFO 2025-12-26 19:22:29,364 database Database connection established successfully
+INFO 2025-12-26 19:22:29,365 database Retrieved task with ID: 27
+INFO 2025-12-26 19:22:29,366 database Database connection established successfully
+INFO 2025-12-26 19:22:29,366 database Database connection established successfully
+INFO 2025-12-26 19:22:29,366 database Retrieved task with ID: 27
+INFO 2025-12-26 19:22:29,372 database Task with ID 27 updated successfully
+INFO 2025-12-26 19:22:29,374 database Database connection established successfully
+INFO 2025-12-26 19:22:29,374 database Retrieved task with ID: 27
+INFO 2025-12-26 19:22:29,374 views Task 27 updated successfully via API
+INFO 2025-12-26 19:22:29,376 database Database connection established successfully
+INFO 2025-12-26 19:22:29,386 database Database connection established successfully
+INFO 2025-12-26 19:22:29,386 database Database initialized successfully
+INFO 2025-12-26 19:22:29,387 database Database connection established successfully
+INFO 2025-12-26 19:22:29,395 database Database connection established successfully
+INFO 2025-12-26 19:22:29,401 database Task created successfully with ID: 28
+INFO 2025-12-26 19:22:29,404 database Database connection established successfully
+INFO 2025-12-26 19:22:29,405 database Retrieved task with ID: 28
+INFO 2025-12-26 19:22:29,405 database Database connection established successfully
+INFO 2025-12-26 19:22:29,406 database Database connection established successfully
+INFO 2025-12-26 19:22:29,406 database Retrieved task with ID: 28
+INFO 2025-12-26 19:22:29,411 database Task with ID 28 updated successfully
+INFO 2025-12-26 19:22:29,413 database Database connection established successfully
+INFO 2025-12-26 19:22:29,414 database Retrieved task with ID: 28
+INFO 2025-12-26 19:22:29,414 views Task 28 updated successfully via API
+INFO 2025-12-26 19:22:29,416 database Database connection established successfully
+INFO 2025-12-26 19:22:29,427 database Database connection established successfully
+INFO 2025-12-26 19:22:29,428 database Database initialized successfully
+INFO 2025-12-26 19:22:29,429 database Database connection established successfully
+INFO 2025-12-26 19:22:29,452 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,453 database Task with ID 999 not found
+WARNING 2025-12-26 19:22:29,453 views Update failed: Task 999 not found
+INFO 2025-12-26 19:22:29,456 database Database connection established successfully
+INFO 2025-12-26 19:22:29,468 database Database connection established successfully
+INFO 2025-12-26 19:22:29,469 database Database initialized successfully
+INFO 2025-12-26 19:22:29,470 database Database connection established successfully
+INFO 2025-12-26 19:22:29,480 database Database connection established successfully
+INFO 2025-12-26 19:22:29,486 database Task created successfully with ID: 29
+INFO 2025-12-26 19:22:29,490 database Database connection established successfully
+INFO 2025-12-26 19:22:29,495 database Task with ID 29 deleted successfully
+INFO 2025-12-26 19:22:29,496 views Task 29 deleted successfully via API
+INFO 2025-12-26 19:22:29,498 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,499 database Task with ID 29 not found
+INFO 2025-12-26 19:22:29,500 database Database connection established successfully
+INFO 2025-12-26 19:22:29,509 database Database connection established successfully
+INFO 2025-12-26 19:22:29,509 database Database initialized successfully
+INFO 2025-12-26 19:22:29,510 database Database connection established successfully
+INFO 2025-12-26 19:22:29,521 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,522 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 19:22:29,522 views Delete failed: Task 999 not found
+INFO 2025-12-26 19:22:29,525 database Database connection established successfully
+INFO 2025-12-26 19:22:29,535 database Database connection established successfully
+INFO 2025-12-26 19:22:29,535 database Database initialized successfully
+INFO 2025-12-26 19:22:29,536 database Database connection established successfully
+INFO 2025-12-26 19:22:29,543 database Database connection established successfully
+INFO 2025-12-26 19:22:29,545 database Database connection established successfully
+INFO 2025-12-26 19:22:29,553 database Database connection established successfully
+INFO 2025-12-26 19:22:29,555 database Database initialized successfully
+INFO 2025-12-26 19:22:29,555 database Database connection established successfully
+INFO 2025-12-26 19:22:29,562 database Database connection established successfully
+INFO 2025-12-26 19:22:29,567 database Task created successfully with ID: 30
+INFO 2025-12-26 19:22:29,570 database Database connection established successfully
+INFO 2025-12-26 19:22:29,570 database Retrieved task with ID: 30
+INFO 2025-12-26 19:22:29,572 database Database connection established successfully
+INFO 2025-12-26 19:22:29,580 database Database connection established successfully
+INFO 2025-12-26 19:22:29,580 database Database initialized successfully
+INFO 2025-12-26 19:22:29,582 database Database connection established successfully
+INFO 2025-12-26 19:22:29,589 database Database connection established successfully
+INFO 2025-12-26 19:22:29,595 database Task created successfully with ID: 31
+INFO 2025-12-26 19:22:29,596 database Database connection established successfully
+INFO 2025-12-26 19:22:29,597 database Database connection established successfully
+INFO 2025-12-26 19:22:29,597 database Retrieved task with ID: 31
+INFO 2025-12-26 19:22:29,603 database Task with ID 31 updated successfully
+INFO 2025-12-26 19:22:29,606 database Database connection established successfully
+INFO 2025-12-26 19:22:29,607 database Retrieved task with ID: 31
+INFO 2025-12-26 19:22:29,608 database Database connection established successfully
+INFO 2025-12-26 19:22:29,618 database Database connection established successfully
+INFO 2025-12-26 19:22:29,619 database Database initialized successfully
+INFO 2025-12-26 19:22:29,619 database Database connection established successfully
+INFO 2025-12-26 19:22:29,628 database Database connection established successfully
+INFO 2025-12-26 19:22:29,633 database Task created successfully with ID: 32
+INFO 2025-12-26 19:22:29,636 database Database connection established successfully
+INFO 2025-12-26 19:22:29,642 database Task with ID 32 deleted successfully
+INFO 2025-12-26 19:22:29,644 database Database connection established successfully
+WARNING 2025-12-26 19:22:29,644 database Task with ID 32 not found
+INFO 2025-12-26 19:22:29,646 database Database connection established successfully
+INFO 2025-12-26 19:22:29,656 database Database connection established successfully
+INFO 2025-12-26 19:22:29,657 database Database initialized successfully
+INFO 2025-12-26 19:22:29,657 database Database connection established successfully
+INFO 2025-12-26 19:22:29,665 database Database connection established successfully
+INFO 2025-12-26 19:22:29,666 database Retrieved 0 tasks
+INFO 2025-12-26 19:22:29,666 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:22:29,755 database Database connection established successfully
+INFO 2025-12-26 19:22:29,764 database Database connection established successfully
+INFO 2025-12-26 19:22:29,765 database Database initialized successfully
+INFO 2025-12-26 19:22:29,765 database Database connection established successfully
+INFO 2025-12-26 19:22:29,774 views Add task page loaded
+INFO 2025-12-26 19:22:29,778 database Database connection established successfully
+INFO 2025-12-26 19:22:45,616 database Database connection established successfully
+INFO 2025-12-26 19:22:45,617 database Database initialized successfully
+INFO 2025-12-26 19:22:51,078 database Database connection established successfully
+INFO 2025-12-26 19:22:51,079 database Database initialized successfully
+INFO 2025-12-26 19:22:51,195 database Database connection established successfully
+INFO 2025-12-26 19:22:51,196 database Database initialized successfully
+INFO 2025-12-26 19:22:51,197 database Database connection established successfully
+INFO 2025-12-26 19:22:51,242 database Database connection established successfully
+INFO 2025-12-26 19:22:51,247 database Task created successfully with ID: 33
+INFO 2025-12-26 19:22:51,249 database Database connection established successfully
+INFO 2025-12-26 19:22:51,249 database Retrieved task with ID: 33
+INFO 2025-12-26 19:22:51,250 views Task created successfully via API: ID 33
+INFO 2025-12-26 19:22:51,253 database Database connection established successfully
+INFO 2025-12-26 19:22:51,261 database Database connection established successfully
+INFO 2025-12-26 19:22:51,261 database Database initialized successfully
+INFO 2025-12-26 19:22:51,262 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,268 views Task creation failed: Title is required
+INFO 2025-12-26 19:22:51,272 database Database connection established successfully
+INFO 2025-12-26 19:22:51,282 database Database connection established successfully
+INFO 2025-12-26 19:22:51,283 database Database initialized successfully
+INFO 2025-12-26 19:22:51,283 database Database connection established successfully
+ERROR 2025-12-26 19:22:51,290 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 19:22:51,293 database Database connection established successfully
+INFO 2025-12-26 19:22:51,302 database Database connection established successfully
+INFO 2025-12-26 19:22:51,302 database Database initialized successfully
+INFO 2025-12-26 19:22:51,303 database Database connection established successfully
+INFO 2025-12-26 19:22:51,311 database Database connection established successfully
+INFO 2025-12-26 19:22:51,313 database Retrieved 0 tasks
+INFO 2025-12-26 19:22:51,313 views Retrieved 0 tasks via API
+INFO 2025-12-26 19:22:51,316 database Database connection established successfully
+INFO 2025-12-26 19:22:51,324 database Database connection established successfully
+INFO 2025-12-26 19:22:51,325 database Database initialized successfully
+INFO 2025-12-26 19:22:51,326 database Database connection established successfully
+INFO 2025-12-26 19:22:51,334 database Database connection established successfully
+INFO 2025-12-26 19:22:51,339 database Task created successfully with ID: 34
+INFO 2025-12-26 19:22:51,341 database Database connection established successfully
+INFO 2025-12-26 19:22:51,346 database Task created successfully with ID: 35
+INFO 2025-12-26 19:22:51,350 database Database connection established successfully
+INFO 2025-12-26 19:22:51,350 database Retrieved 2 tasks
+INFO 2025-12-26 19:22:51,350 views Retrieved 2 tasks via API
+INFO 2025-12-26 19:22:51,352 database Database connection established successfully
+INFO 2025-12-26 19:22:51,361 database Database connection established successfully
+INFO 2025-12-26 19:22:51,362 database Database initialized successfully
+INFO 2025-12-26 19:22:51,363 database Database connection established successfully
+INFO 2025-12-26 19:22:51,371 database Database connection established successfully
+INFO 2025-12-26 19:22:51,376 database Task created successfully with ID: 36
+INFO 2025-12-26 19:22:51,380 database Database connection established successfully
+INFO 2025-12-26 19:22:51,380 database Retrieved task with ID: 36
+INFO 2025-12-26 19:22:51,381 views Retrieved task 36 via API
+INFO 2025-12-26 19:22:51,383 database Database connection established successfully
+INFO 2025-12-26 19:22:51,391 database Database connection established successfully
+INFO 2025-12-26 19:22:51,392 database Database initialized successfully
+INFO 2025-12-26 19:22:51,392 database Database connection established successfully
+INFO 2025-12-26 19:22:51,401 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,402 database Task with ID 999 not found
+WARNING 2025-12-26 19:22:51,402 views Task 999 not found via API
+INFO 2025-12-26 19:22:51,405 database Database connection established successfully
+INFO 2025-12-26 19:22:51,412 database Database connection established successfully
+INFO 2025-12-26 19:22:51,413 database Database initialized successfully
+INFO 2025-12-26 19:22:51,414 database Database connection established successfully
+INFO 2025-12-26 19:22:51,421 database Database connection established successfully
+INFO 2025-12-26 19:22:51,427 database Task created successfully with ID: 37
+INFO 2025-12-26 19:22:51,430 database Database connection established successfully
+INFO 2025-12-26 19:22:51,430 database Retrieved task with ID: 37
+INFO 2025-12-26 19:22:51,431 database Database connection established successfully
+INFO 2025-12-26 19:22:51,431 database Database connection established successfully
+INFO 2025-12-26 19:22:51,432 database Retrieved task with ID: 37
+INFO 2025-12-26 19:22:51,437 database Task with ID 37 updated successfully
+INFO 2025-12-26 19:22:51,439 database Database connection established successfully
+INFO 2025-12-26 19:22:51,440 database Retrieved task with ID: 37
+INFO 2025-12-26 19:22:51,440 views Task 37 updated successfully via API
+INFO 2025-12-26 19:22:51,442 database Database connection established successfully
+INFO 2025-12-26 19:22:51,450 database Database connection established successfully
+INFO 2025-12-26 19:22:51,452 database Database initialized successfully
+INFO 2025-12-26 19:22:51,452 database Database connection established successfully
+INFO 2025-12-26 19:22:51,460 database Database connection established successfully
+INFO 2025-12-26 19:22:51,465 database Task created successfully with ID: 38
+INFO 2025-12-26 19:22:51,468 database Database connection established successfully
+INFO 2025-12-26 19:22:51,469 database Retrieved task with ID: 38
+INFO 2025-12-26 19:22:51,469 database Database connection established successfully
+INFO 2025-12-26 19:22:51,470 database Database connection established successfully
+INFO 2025-12-26 19:22:51,470 database Retrieved task with ID: 38
+INFO 2025-12-26 19:22:51,476 database Task with ID 38 updated successfully
+INFO 2025-12-26 19:22:51,478 database Database connection established successfully
+INFO 2025-12-26 19:22:51,479 database Retrieved task with ID: 38
+INFO 2025-12-26 19:22:51,479 views Task 38 updated successfully via API
+INFO 2025-12-26 19:22:51,482 database Database connection established successfully
+INFO 2025-12-26 19:22:51,490 database Database connection established successfully
+INFO 2025-12-26 19:22:51,491 database Database initialized successfully
+INFO 2025-12-26 19:22:51,491 database Database connection established successfully
+INFO 2025-12-26 19:22:51,499 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,500 database Task with ID 999 not found
+WARNING 2025-12-26 19:22:51,500 views Update failed: Task 999 not found
+INFO 2025-12-26 19:22:51,502 database Database connection established successfully
+INFO 2025-12-26 19:22:51,510 database Database connection established successfully
+INFO 2025-12-26 19:22:51,511 database Database initialized successfully
+INFO 2025-12-26 19:22:51,512 database Database connection established successfully
+INFO 2025-12-26 19:22:51,519 database Database connection established successfully
+INFO 2025-12-26 19:22:51,524 database Task created successfully with ID: 39
+INFO 2025-12-26 19:22:51,528 database Database connection established successfully
+INFO 2025-12-26 19:22:51,532 database Task with ID 39 deleted successfully
+INFO 2025-12-26 19:22:51,532 views Task 39 deleted successfully via API
+INFO 2025-12-26 19:22:51,535 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,535 database Task with ID 39 not found
+INFO 2025-12-26 19:22:51,537 database Database connection established successfully
+INFO 2025-12-26 19:22:51,544 database Database connection established successfully
+INFO 2025-12-26 19:22:51,546 database Database initialized successfully
+INFO 2025-12-26 19:22:51,546 database Database connection established successfully
+INFO 2025-12-26 19:22:51,555 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,555 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 19:22:51,557 views Delete failed: Task 999 not found
+INFO 2025-12-26 19:22:51,559 database Database connection established successfully
+INFO 2025-12-26 19:22:51,566 database Database connection established successfully
+INFO 2025-12-26 19:22:51,566 database Database initialized successfully
+INFO 2025-12-26 19:22:51,567 database Database connection established successfully
+INFO 2025-12-26 19:22:51,575 database Database connection established successfully
+INFO 2025-12-26 19:22:51,576 database Database connection established successfully
+INFO 2025-12-26 19:22:51,586 database Database connection established successfully
+INFO 2025-12-26 19:22:51,587 database Database initialized successfully
+INFO 2025-12-26 19:22:51,587 database Database connection established successfully
+INFO 2025-12-26 19:22:51,595 database Database connection established successfully
+INFO 2025-12-26 19:22:51,600 database Task created successfully with ID: 40
+INFO 2025-12-26 19:22:51,602 database Database connection established successfully
+INFO 2025-12-26 19:22:51,603 database Retrieved task with ID: 40
+INFO 2025-12-26 19:22:51,604 database Database connection established successfully
+INFO 2025-12-26 19:22:51,611 database Database connection established successfully
+INFO 2025-12-26 19:22:51,613 database Database initialized successfully
+INFO 2025-12-26 19:22:51,613 database Database connection established successfully
+INFO 2025-12-26 19:22:51,621 database Database connection established successfully
+INFO 2025-12-26 19:22:51,627 database Task created successfully with ID: 41
+INFO 2025-12-26 19:22:51,628 database Database connection established successfully
+INFO 2025-12-26 19:22:51,629 database Database connection established successfully
+INFO 2025-12-26 19:22:51,630 database Retrieved task with ID: 41
+INFO 2025-12-26 19:22:51,635 database Task with ID 41 updated successfully
+INFO 2025-12-26 19:22:51,636 database Database connection established successfully
+INFO 2025-12-26 19:22:51,637 database Retrieved task with ID: 41
+INFO 2025-12-26 19:22:51,638 database Database connection established successfully
+INFO 2025-12-26 19:22:51,648 database Database connection established successfully
+INFO 2025-12-26 19:22:51,649 database Database initialized successfully
+INFO 2025-12-26 19:22:51,649 database Database connection established successfully
+INFO 2025-12-26 19:22:51,658 database Database connection established successfully
+INFO 2025-12-26 19:22:51,663 database Task created successfully with ID: 42
+INFO 2025-12-26 19:22:51,665 database Database connection established successfully
+INFO 2025-12-26 19:22:51,671 database Task with ID 42 deleted successfully
+INFO 2025-12-26 19:22:51,672 database Database connection established successfully
+WARNING 2025-12-26 19:22:51,674 database Task with ID 42 not found
+INFO 2025-12-26 19:22:51,675 database Database connection established successfully
+INFO 2025-12-26 19:22:51,683 database Database connection established successfully
+INFO 2025-12-26 19:22:51,684 database Database initialized successfully
+INFO 2025-12-26 19:22:51,684 database Database connection established successfully
+INFO 2025-12-26 19:22:51,693 database Database connection established successfully
+INFO 2025-12-26 19:22:51,694 database Retrieved 0 tasks
+INFO 2025-12-26 19:22:51,694 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:22:51,736 database Database connection established successfully
+INFO 2025-12-26 19:22:51,745 database Database connection established successfully
+INFO 2025-12-26 19:22:51,745 database Database initialized successfully
+INFO 2025-12-26 19:22:51,746 database Database connection established successfully
+INFO 2025-12-26 19:22:51,752 views Add task page loaded
+INFO 2025-12-26 19:22:51,757 database Database connection established successfully
+INFO 2025-12-26 19:23:08,874 database Database connection established successfully
+INFO 2025-12-26 19:23:08,875 database Database initialized successfully
+INFO 2025-12-26 19:23:09,922 database Database connection established successfully
+INFO 2025-12-26 19:23:09,923 database Database initialized successfully
+INFO 2025-12-26 19:23:16,987 database Database connection established successfully
+INFO 2025-12-26 19:23:16,988 database Retrieved 0 tasks
+INFO 2025-12-26 19:23:16,988 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:23:19,741 database Database connection established successfully
+INFO 2025-12-26 19:23:19,742 database Retrieved 0 tasks
+INFO 2025-12-26 19:23:19,742 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:23:24,514 database Database connection established successfully
+INFO 2025-12-26 19:23:24,519 database Retrieved 0 tasks
+INFO 2025-12-26 19:23:24,521 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:23:25,542 views Add task page loaded
+INFO 2025-12-26 19:23:40,100 database Database connection established successfully
+INFO 2025-12-26 19:23:40,106 database Task created successfully with ID: 43
+INFO 2025-12-26 19:23:40,110 database Database connection established successfully
+INFO 2025-12-26 19:23:40,111 database Retrieved task with ID: 43
+INFO 2025-12-26 19:23:40,112 views Task created successfully via API: ID 43
+INFO 2025-12-26 19:23:41,603 database Database connection established successfully
+INFO 2025-12-26 19:23:41,606 database Retrieved 1 tasks
+INFO 2025-12-26 19:23:41,608 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:23:49,440 database Database connection established successfully
+INFO 2025-12-26 19:23:49,447 database Task with ID 43 deleted successfully
+INFO 2025-12-26 19:23:49,447 views Task 43 deleted successfully via API
+INFO 2025-12-26 19:23:51,410 database Database connection established successfully
+INFO 2025-12-26 19:23:51,411 database Retrieved 0 tasks
+INFO 2025-12-26 19:23:51,412 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:27:47,604 database Database connection established successfully
+INFO 2025-12-26 19:27:47,606 database Database initialized successfully
+INFO 2025-12-26 19:27:49,354 database Database connection established successfully
+INFO 2025-12-26 19:27:49,356 database Database initialized successfully
+INFO 2025-12-26 19:27:50,841 views Add task page loaded
+INFO 2025-12-26 19:27:51,174 views Add task page loaded
+INFO 2025-12-26 19:28:04,120 database Database connection established successfully
+INFO 2025-12-26 19:28:04,128 database Task created successfully with ID: 44
+INFO 2025-12-26 19:28:04,131 database Database connection established successfully
+INFO 2025-12-26 19:28:04,132 database Retrieved task with ID: 44
+INFO 2025-12-26 19:28:04,133 views Task created successfully via API: ID 44
+INFO 2025-12-26 19:28:05,969 database Database connection established successfully
+INFO 2025-12-26 19:28:05,970 database Retrieved 1 tasks
+INFO 2025-12-26 19:28:05,970 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:29:14,422 database Database connection established successfully
+INFO 2025-12-26 19:29:14,423 database Database initialized successfully
+INFO 2025-12-26 19:29:17,986 database Database connection established successfully
+INFO 2025-12-26 19:29:17,987 database Database initialized successfully
+INFO 2025-12-26 19:29:47,453 database Database connection established successfully
+INFO 2025-12-26 19:29:47,454 database Database initialized successfully
+INFO 2025-12-26 19:29:47,621 database Database connection established successfully
+INFO 2025-12-26 19:29:47,622 database Database initialized successfully
+INFO 2025-12-26 19:29:47,624 database Database connection established successfully
+INFO 2025-12-26 19:29:47,681 database Database connection established successfully
+INFO 2025-12-26 19:29:47,686 database Task created successfully with ID: 45
+INFO 2025-12-26 19:29:47,690 database Database connection established successfully
+INFO 2025-12-26 19:29:47,690 database Retrieved task with ID: 45
+INFO 2025-12-26 19:29:47,691 views Task created successfully via API: ID 45
+INFO 2025-12-26 19:29:47,693 database Database connection established successfully
+INFO 2025-12-26 19:29:47,704 database Database connection established successfully
+INFO 2025-12-26 19:29:47,706 database Database initialized successfully
+INFO 2025-12-26 19:29:47,706 database Database connection established successfully
+WARNING 2025-12-26 19:29:47,715 views Task creation failed: Title is required
+INFO 2025-12-26 19:29:47,721 database Database connection established successfully
+INFO 2025-12-26 19:29:47,734 database Database connection established successfully
+INFO 2025-12-26 19:29:47,735 database Database initialized successfully
+INFO 2025-12-26 19:29:47,736 database Database connection established successfully
+ERROR 2025-12-26 19:29:47,746 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 19:29:47,750 database Database connection established successfully
+INFO 2025-12-26 19:29:47,762 database Database connection established successfully
+INFO 2025-12-26 19:29:47,763 database Database initialized successfully
+INFO 2025-12-26 19:29:47,764 database Database connection established successfully
+INFO 2025-12-26 19:29:47,775 database Database connection established successfully
+INFO 2025-12-26 19:29:47,776 database Retrieved 0 tasks
+INFO 2025-12-26 19:29:47,776 views Retrieved 0 tasks via API
+INFO 2025-12-26 19:29:47,778 database Database connection established successfully
+INFO 2025-12-26 19:29:47,790 database Database connection established successfully
+INFO 2025-12-26 19:29:47,791 database Database initialized successfully
+INFO 2025-12-26 19:29:47,792 database Database connection established successfully
+INFO 2025-12-26 19:29:47,802 database Database connection established successfully
+INFO 2025-12-26 19:29:47,809 database Task created successfully with ID: 46
+INFO 2025-12-26 19:29:47,811 database Database connection established successfully
+INFO 2025-12-26 19:29:47,820 database Task created successfully with ID: 47
+INFO 2025-12-26 19:29:47,823 database Database connection established successfully
+INFO 2025-12-26 19:29:47,824 database Retrieved 2 tasks
+INFO 2025-12-26 19:29:47,824 views Retrieved 2 tasks via API
+INFO 2025-12-26 19:29:47,826 database Database connection established successfully
+INFO 2025-12-26 19:29:47,838 database Database connection established successfully
+INFO 2025-12-26 19:29:47,839 database Database initialized successfully
+INFO 2025-12-26 19:29:47,840 database Database connection established successfully
+INFO 2025-12-26 19:29:47,850 database Database connection established successfully
+INFO 2025-12-26 19:29:47,857 database Task created successfully with ID: 48
+INFO 2025-12-26 19:29:47,862 database Database connection established successfully
+INFO 2025-12-26 19:29:47,862 database Retrieved task with ID: 48
+INFO 2025-12-26 19:29:47,864 views Retrieved task 48 via API
+INFO 2025-12-26 19:29:47,866 database Database connection established successfully
+INFO 2025-12-26 19:29:47,877 database Database connection established successfully
+INFO 2025-12-26 19:29:47,879 database Database initialized successfully
+INFO 2025-12-26 19:29:47,880 database Database connection established successfully
+INFO 2025-12-26 19:29:47,891 database Database connection established successfully
+WARNING 2025-12-26 19:29:47,891 database Task with ID 999 not found
+WARNING 2025-12-26 19:29:47,893 views Task 999 not found via API
+INFO 2025-12-26 19:29:47,894 database Database connection established successfully
+INFO 2025-12-26 19:29:47,905 database Database connection established successfully
+INFO 2025-12-26 19:29:47,907 database Database initialized successfully
+INFO 2025-12-26 19:29:47,907 database Database connection established successfully
+INFO 2025-12-26 19:29:47,918 database Database connection established successfully
+INFO 2025-12-26 19:29:47,924 database Task created successfully with ID: 49
+INFO 2025-12-26 19:29:47,929 database Database connection established successfully
+INFO 2025-12-26 19:29:47,929 database Retrieved task with ID: 49
+INFO 2025-12-26 19:29:47,931 database Database connection established successfully
+INFO 2025-12-26 19:29:47,932 database Database connection established successfully
+INFO 2025-12-26 19:29:47,932 database Retrieved task with ID: 49
+INFO 2025-12-26 19:29:47,938 database Task with ID 49 updated successfully
+INFO 2025-12-26 19:29:47,940 database Database connection established successfully
+INFO 2025-12-26 19:29:47,942 database Retrieved task with ID: 49
+INFO 2025-12-26 19:29:47,942 views Task 49 updated successfully via API
+INFO 2025-12-26 19:29:47,944 database Database connection established successfully
+INFO 2025-12-26 19:29:47,957 database Database connection established successfully
+INFO 2025-12-26 19:29:47,958 database Database initialized successfully
+INFO 2025-12-26 19:29:47,959 database Database connection established successfully
+INFO 2025-12-26 19:29:47,968 database Database connection established successfully
+INFO 2025-12-26 19:29:47,976 database Task created successfully with ID: 50
+INFO 2025-12-26 19:29:47,980 database Database connection established successfully
+INFO 2025-12-26 19:29:47,981 database Retrieved task with ID: 50
+INFO 2025-12-26 19:29:47,982 database Database connection established successfully
+INFO 2025-12-26 19:29:47,982 database Database connection established successfully
+INFO 2025-12-26 19:29:47,984 database Retrieved task with ID: 50
+INFO 2025-12-26 19:29:47,989 database Task with ID 50 updated successfully
+INFO 2025-12-26 19:29:47,993 database Database connection established successfully
+INFO 2025-12-26 19:29:47,994 database Retrieved task with ID: 50
+INFO 2025-12-26 19:29:47,994 views Task 50 updated successfully via API
+INFO 2025-12-26 19:29:47,996 database Database connection established successfully
+INFO 2025-12-26 19:29:48,008 database Database connection established successfully
+INFO 2025-12-26 19:29:48,009 database Database initialized successfully
+INFO 2025-12-26 19:29:48,009 database Database connection established successfully
+INFO 2025-12-26 19:29:48,020 database Database connection established successfully
+WARNING 2025-12-26 19:29:48,022 database Task with ID 999 not found
+WARNING 2025-12-26 19:29:48,022 views Update failed: Task 999 not found
+INFO 2025-12-26 19:29:48,025 database Database connection established successfully
+INFO 2025-12-26 19:29:48,036 database Database connection established successfully
+INFO 2025-12-26 19:29:48,037 database Database initialized successfully
+INFO 2025-12-26 19:29:48,039 database Database connection established successfully
+INFO 2025-12-26 19:29:48,049 database Database connection established successfully
+INFO 2025-12-26 19:29:48,056 database Task created successfully with ID: 51
+INFO 2025-12-26 19:29:48,061 database Database connection established successfully
+INFO 2025-12-26 19:29:48,067 database Task with ID 51 deleted successfully
+INFO 2025-12-26 19:29:48,067 views Task 51 deleted successfully via API
+INFO 2025-12-26 19:29:48,071 database Database connection established successfully
+WARNING 2025-12-26 19:29:48,071 database Task with ID 51 not found
+INFO 2025-12-26 19:29:48,073 database Database connection established successfully
+INFO 2025-12-26 19:29:48,085 database Database connection established successfully
+INFO 2025-12-26 19:29:48,086 database Database initialized successfully
+INFO 2025-12-26 19:29:48,087 database Database connection established successfully
+INFO 2025-12-26 19:29:48,098 database Database connection established successfully
+WARNING 2025-12-26 19:29:48,099 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 19:29:48,100 views Delete failed: Task 999 not found
+INFO 2025-12-26 19:29:48,102 database Database connection established successfully
+INFO 2025-12-26 19:29:48,114 database Database connection established successfully
+INFO 2025-12-26 19:29:48,115 database Database initialized successfully
+INFO 2025-12-26 19:29:48,116 database Database connection established successfully
+INFO 2025-12-26 19:29:48,126 database Database connection established successfully
+INFO 2025-12-26 19:29:48,129 database Database connection established successfully
+INFO 2025-12-26 19:29:48,139 database Database connection established successfully
+INFO 2025-12-26 19:29:48,140 database Database initialized successfully
+INFO 2025-12-26 19:29:48,140 database Database connection established successfully
+INFO 2025-12-26 19:29:48,152 database Database connection established successfully
+INFO 2025-12-26 19:29:48,159 database Task created successfully with ID: 52
+INFO 2025-12-26 19:29:48,161 database Database connection established successfully
+INFO 2025-12-26 19:29:48,162 database Retrieved task with ID: 52
+INFO 2025-12-26 19:29:48,164 database Database connection established successfully
+INFO 2025-12-26 19:29:48,176 database Database connection established successfully
+INFO 2025-12-26 19:29:48,176 database Database initialized successfully
+INFO 2025-12-26 19:29:48,177 database Database connection established successfully
+INFO 2025-12-26 19:29:48,188 database Database connection established successfully
+INFO 2025-12-26 19:29:48,195 database Task created successfully with ID: 53
+INFO 2025-12-26 19:29:48,197 database Database connection established successfully
+INFO 2025-12-26 19:29:48,198 database Database connection established successfully
+INFO 2025-12-26 19:29:48,199 database Retrieved task with ID: 53
+INFO 2025-12-26 19:29:48,206 database Task with ID 53 updated successfully
+INFO 2025-12-26 19:29:48,208 database Database connection established successfully
+INFO 2025-12-26 19:29:48,209 database Retrieved task with ID: 53
+INFO 2025-12-26 19:29:48,211 database Database connection established successfully
+INFO 2025-12-26 19:29:48,223 database Database connection established successfully
+INFO 2025-12-26 19:29:48,224 database Database initialized successfully
+INFO 2025-12-26 19:29:48,225 database Database connection established successfully
+INFO 2025-12-26 19:29:48,234 database Database connection established successfully
+INFO 2025-12-26 19:29:48,241 database Task created successfully with ID: 54
+INFO 2025-12-26 19:29:48,245 database Database connection established successfully
+INFO 2025-12-26 19:29:48,251 database Task with ID 54 deleted successfully
+INFO 2025-12-26 19:29:48,253 database Database connection established successfully
+WARNING 2025-12-26 19:29:48,254 database Task with ID 54 not found
+INFO 2025-12-26 19:29:48,257 database Database connection established successfully
+INFO 2025-12-26 19:29:48,267 database Database connection established successfully
+INFO 2025-12-26 19:29:48,268 database Database initialized successfully
+INFO 2025-12-26 19:29:48,269 database Database connection established successfully
+INFO 2025-12-26 19:29:48,281 database Database connection established successfully
+INFO 2025-12-26 19:29:48,283 database Retrieved 0 tasks
+INFO 2025-12-26 19:29:48,283 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:29:48,426 database Database connection established successfully
+INFO 2025-12-26 19:29:48,435 database Database connection established successfully
+INFO 2025-12-26 19:29:48,437 database Database initialized successfully
+INFO 2025-12-26 19:29:48,437 database Database connection established successfully
+INFO 2025-12-26 19:29:48,446 views Add task page loaded
+INFO 2025-12-26 19:29:48,452 database Database connection established successfully
+INFO 2025-12-26 19:30:04,006 database Database connection established successfully
+INFO 2025-12-26 19:30:04,007 database Database initialized successfully
+INFO 2025-12-26 19:30:13,555 database Database connection established successfully
+INFO 2025-12-26 19:30:13,556 database Retrieved 0 tasks
+INFO 2025-12-26 19:30:13,556 views Index page loaded with 0 tasks
+INFO 2025-12-26 19:30:15,747 views Add task page loaded
+INFO 2025-12-26 19:30:30,965 database Database connection established successfully
+INFO 2025-12-26 19:30:30,978 database Task created successfully with ID: 55
+INFO 2025-12-26 19:30:30,981 database Database connection established successfully
+INFO 2025-12-26 19:30:30,983 database Retrieved task with ID: 55
+INFO 2025-12-26 19:30:30,983 views Task created successfully via API: ID 55
+INFO 2025-12-26 19:30:32,341 database Database connection established successfully
+INFO 2025-12-26 19:30:32,342 database Retrieved 1 tasks
+INFO 2025-12-26 19:30:32,343 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:30:36,612 database Database connection established successfully
+INFO 2025-12-26 19:30:36,613 database Retrieved task with ID: 55
+INFO 2025-12-26 19:30:36,615 views Edit task page loaded for task 55
+INFO 2025-12-26 19:30:42,496 database Database connection established successfully
+INFO 2025-12-26 19:30:42,497 database Retrieved task with ID: 55
+INFO 2025-12-26 19:30:42,499 database Database connection established successfully
+INFO 2025-12-26 19:30:42,500 database Database connection established successfully
+INFO 2025-12-26 19:30:42,501 database Retrieved task with ID: 55
+INFO 2025-12-26 19:30:42,508 database Task with ID 55 updated successfully
+INFO 2025-12-26 19:30:42,512 database Database connection established successfully
+INFO 2025-12-26 19:30:42,515 database Retrieved task with ID: 55
+INFO 2025-12-26 19:30:42,515 views Task 55 updated successfully via API
+INFO 2025-12-26 19:30:44,011 database Database connection established successfully
+INFO 2025-12-26 19:30:44,013 database Retrieved 1 tasks
+INFO 2025-12-26 19:30:44,013 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:36:01,776 database Database connection established successfully
+INFO 2025-12-26 19:36:01,778 database Retrieved 1 tasks
+INFO 2025-12-26 19:36:01,778 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:38:40,990 database Database connection established successfully
+INFO 2025-12-26 19:38:40,992 database Database initialized successfully
+INFO 2025-12-26 19:38:42,437 database Database connection established successfully
+INFO 2025-12-26 19:38:42,438 database Database initialized successfully
+INFO 2025-12-26 19:38:44,606 database Database connection established successfully
+INFO 2025-12-26 19:38:44,608 database Retrieved 1 tasks
+INFO 2025-12-26 19:38:44,608 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:41:29,225 database Database connection established successfully
+INFO 2025-12-26 19:41:29,227 database Database initialized successfully
+INFO 2025-12-26 19:41:30,754 database Database connection established successfully
+INFO 2025-12-26 19:41:30,756 database Database initialized successfully
+INFO 2025-12-26 19:41:33,019 database Database connection established successfully
+INFO 2025-12-26 19:41:33,020 database Retrieved 1 tasks
+INFO 2025-12-26 19:41:33,022 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:41:55,024 database Database connection established successfully
+INFO 2025-12-26 19:41:55,025 database Retrieved task with ID: 55
+INFO 2025-12-26 19:41:55,026 views Edit task page loaded for task 55
+INFO 2025-12-26 19:41:57,899 database Database connection established successfully
+INFO 2025-12-26 19:41:57,900 database Retrieved 1 tasks
+INFO 2025-12-26 19:41:57,901 views Index page loaded with 1 tasks
+INFO 2025-12-26 19:42:01,147 database Database connection established successfully
+INFO 2025-12-26 19:42:01,148 database Retrieved task with ID: 55
+INFO 2025-12-26 19:42:01,149 views Edit task page loaded for task 55
+INFO 2025-12-26 19:42:04,588 database Database connection established successfully
+INFO 2025-12-26 19:42:04,589 database Retrieved task with ID: 55
+INFO 2025-12-26 19:42:04,589 database Database connection established successfully
+INFO 2025-12-26 19:42:04,593 database Database connection established successfully
+INFO 2025-12-26 19:42:04,593 database Retrieved task with ID: 55
+INFO 2025-12-26 19:42:04,602 database Task with ID 55 updated successfully
+INFO 2025-12-26 19:42:04,607 database Database connection established successfully
+INFO 2025-12-26 19:42:04,608 database Retrieved task with ID: 55
+INFO 2025-12-26 19:42:04,608 views Task 55 updated successfully via API
+INFO 2025-12-26 19:42:06,899 database Database connection established successfully
+INFO 2025-12-26 19:42:06,903 database Retrieved 1 tasks
+INFO 2025-12-26 19:42:06,911 views Index page loaded with 1 tasks
+INFO 2025-12-26 23:14:22,576 database Database connection established successfully
+INFO 2025-12-26 23:14:22,583 database Database initialized successfully
+INFO 2025-12-26 23:14:37,846 database Database connection established successfully
+INFO 2025-12-26 23:14:37,848 database Database initialized successfully
+INFO 2025-12-26 23:14:39,399 database Database connection established successfully
+INFO 2025-12-26 23:14:39,401 database Database initialized successfully
+INFO 2025-12-26 23:14:42,917 database Database connection established successfully
+INFO 2025-12-26 23:14:42,941 database Retrieved 1 tasks
+INFO 2025-12-26 23:14:42,947 views Index page loaded with 1 tasks
+INFO 2025-12-26 23:14:51,297 views Add task page loaded
+INFO 2025-12-26 23:15:37,168 database Database connection established successfully
+INFO 2025-12-26 23:15:37,581 database Task created successfully with ID: 56
+INFO 2025-12-26 23:15:37,585 database Database connection established successfully
+INFO 2025-12-26 23:15:37,588 database Retrieved task with ID: 56
+INFO 2025-12-26 23:15:37,591 views Task created successfully via API: ID 56
+INFO 2025-12-26 23:15:39,845 database Database connection established successfully
+INFO 2025-12-26 23:15:39,847 database Retrieved 2 tasks
+INFO 2025-12-26 23:15:39,850 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:15:41,855 database Database connection established successfully
+INFO 2025-12-26 23:15:41,857 database Retrieved task with ID: 55
+INFO 2025-12-26 23:15:41,857 views Edit task page loaded for task 55
+INFO 2025-12-26 23:15:45,551 database Database connection established successfully
+INFO 2025-12-26 23:15:45,553 database Retrieved task with ID: 55
+INFO 2025-12-26 23:15:45,556 database Database connection established successfully
+INFO 2025-12-26 23:15:45,557 database Database connection established successfully
+INFO 2025-12-26 23:15:45,561 database Retrieved task with ID: 55
+INFO 2025-12-26 23:15:45,691 database Task with ID 55 updated successfully
+INFO 2025-12-26 23:15:45,695 database Database connection established successfully
+INFO 2025-12-26 23:15:45,698 database Retrieved task with ID: 55
+INFO 2025-12-26 23:15:45,699 views Task 55 updated successfully via API
+INFO 2025-12-26 23:15:47,670 database Database connection established successfully
+INFO 2025-12-26 23:15:47,677 database Retrieved 2 tasks
+INFO 2025-12-26 23:15:47,679 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:15:59,867 database Database connection established successfully
+INFO 2025-12-26 23:15:59,868 database Retrieved 2 tasks
+INFO 2025-12-26 23:15:59,869 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:16:01,296 database Database connection established successfully
+INFO 2025-12-26 23:16:01,298 database Retrieved 2 tasks
+INFO 2025-12-26 23:16:01,298 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:16:50,752 database Database connection established successfully
+INFO 2025-12-26 23:16:50,755 database Database initialized successfully
+INFO 2025-12-26 23:16:51,240 database Database connection established successfully
+INFO 2025-12-26 23:16:51,241 database Database initialized successfully
+INFO 2025-12-26 23:16:51,242 database Database connection established successfully
+INFO 2025-12-26 23:16:51,487 database Database connection established successfully
+INFO 2025-12-26 23:16:51,594 database Task created successfully with ID: 57
+INFO 2025-12-26 23:16:51,598 database Database connection established successfully
+INFO 2025-12-26 23:16:51,600 database Retrieved task with ID: 57
+INFO 2025-12-26 23:16:51,601 views Task created successfully via API: ID 57
+INFO 2025-12-26 23:16:51,605 database Database connection established successfully
+INFO 2025-12-26 23:16:51,736 database Database connection established successfully
+INFO 2025-12-26 23:16:51,737 database Database initialized successfully
+INFO 2025-12-26 23:16:51,738 database Database connection established successfully
+WARNING 2025-12-26 23:16:51,874 views Task creation failed: Title is required
+INFO 2025-12-26 23:16:51,895 database Database connection established successfully
+INFO 2025-12-26 23:16:52,029 database Database connection established successfully
+INFO 2025-12-26 23:16:52,031 database Database initialized successfully
+INFO 2025-12-26 23:16:52,032 database Database connection established successfully
+ERROR 2025-12-26 23:16:52,152 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 23:16:52,160 database Database connection established successfully
+INFO 2025-12-26 23:16:52,280 database Database connection established successfully
+INFO 2025-12-26 23:16:52,282 database Database initialized successfully
+INFO 2025-12-26 23:16:52,283 database Database connection established successfully
+INFO 2025-12-26 23:16:52,401 database Database connection established successfully
+INFO 2025-12-26 23:16:52,403 database Retrieved 0 tasks
+INFO 2025-12-26 23:16:52,404 views Retrieved 0 tasks via API
+INFO 2025-12-26 23:16:52,407 database Database connection established successfully
+INFO 2025-12-26 23:16:52,524 database Database connection established successfully
+INFO 2025-12-26 23:16:52,526 database Database initialized successfully
+INFO 2025-12-26 23:16:52,528 database Database connection established successfully
+INFO 2025-12-26 23:16:52,633 database Database connection established successfully
+INFO 2025-12-26 23:16:52,726 database Task created successfully with ID: 58
+INFO 2025-12-26 23:16:52,730 database Database connection established successfully
+INFO 2025-12-26 23:16:52,848 database Task created successfully with ID: 59
+INFO 2025-12-26 23:16:52,851 database Database connection established successfully
+INFO 2025-12-26 23:16:52,852 database Retrieved 2 tasks
+INFO 2025-12-26 23:16:52,853 views Retrieved 2 tasks via API
+INFO 2025-12-26 23:16:52,855 database Database connection established successfully
+INFO 2025-12-26 23:16:52,965 database Database connection established successfully
+INFO 2025-12-26 23:16:52,966 database Database initialized successfully
+INFO 2025-12-26 23:16:52,966 database Database connection established successfully
+INFO 2025-12-26 23:16:53,074 database Database connection established successfully
+INFO 2025-12-26 23:16:53,182 database Task created successfully with ID: 60
+INFO 2025-12-26 23:16:53,186 database Database connection established successfully
+INFO 2025-12-26 23:16:53,187 database Retrieved task with ID: 60
+INFO 2025-12-26 23:16:53,187 views Retrieved task 60 via API
+INFO 2025-12-26 23:16:53,189 database Database connection established successfully
+INFO 2025-12-26 23:16:53,298 database Database connection established successfully
+INFO 2025-12-26 23:16:53,299 database Database initialized successfully
+INFO 2025-12-26 23:16:53,299 database Database connection established successfully
+INFO 2025-12-26 23:16:53,412 database Database connection established successfully
+WARNING 2025-12-26 23:16:53,413 database Task with ID 999 not found
+WARNING 2025-12-26 23:16:53,414 views Task 999 not found via API
+INFO 2025-12-26 23:16:53,417 database Database connection established successfully
+INFO 2025-12-26 23:16:53,521 database Database connection established successfully
+INFO 2025-12-26 23:16:53,522 database Database initialized successfully
+INFO 2025-12-26 23:16:53,522 database Database connection established successfully
+INFO 2025-12-26 23:16:53,653 database Database connection established successfully
+INFO 2025-12-26 23:16:53,760 database Task created successfully with ID: 61
+INFO 2025-12-26 23:16:53,765 database Database connection established successfully
+INFO 2025-12-26 23:16:53,766 database Retrieved task with ID: 61
+INFO 2025-12-26 23:16:53,767 database Database connection established successfully
+INFO 2025-12-26 23:16:53,768 database Database connection established successfully
+INFO 2025-12-26 23:16:53,769 database Retrieved task with ID: 61
+INFO 2025-12-26 23:16:53,871 database Task with ID 61 updated successfully
+INFO 2025-12-26 23:16:53,874 database Database connection established successfully
+INFO 2025-12-26 23:16:53,875 database Retrieved task with ID: 61
+INFO 2025-12-26 23:16:53,876 views Task 61 updated successfully via API
+INFO 2025-12-26 23:16:53,879 database Database connection established successfully
+INFO 2025-12-26 23:16:53,988 database Database connection established successfully
+INFO 2025-12-26 23:16:53,990 database Database initialized successfully
+INFO 2025-12-26 23:16:53,991 database Database connection established successfully
+INFO 2025-12-26 23:16:54,097 database Database connection established successfully
+INFO 2025-12-26 23:16:54,204 database Task created successfully with ID: 62
+INFO 2025-12-26 23:16:54,209 database Database connection established successfully
+INFO 2025-12-26 23:16:54,210 database Retrieved task with ID: 62
+INFO 2025-12-26 23:16:54,211 database Database connection established successfully
+INFO 2025-12-26 23:16:54,211 database Database connection established successfully
+INFO 2025-12-26 23:16:54,212 database Retrieved task with ID: 62
+INFO 2025-12-26 23:16:54,315 database Task with ID 62 updated successfully
+INFO 2025-12-26 23:16:54,318 database Database connection established successfully
+INFO 2025-12-26 23:16:54,319 database Retrieved task with ID: 62
+INFO 2025-12-26 23:16:54,319 views Task 62 updated successfully via API
+INFO 2025-12-26 23:16:54,323 database Database connection established successfully
+INFO 2025-12-26 23:16:54,444 database Database connection established successfully
+INFO 2025-12-26 23:16:54,445 database Database initialized successfully
+INFO 2025-12-26 23:16:54,446 database Database connection established successfully
+INFO 2025-12-26 23:16:54,553 database Database connection established successfully
+WARNING 2025-12-26 23:16:54,554 database Task with ID 999 not found
+WARNING 2025-12-26 23:16:54,555 views Update failed: Task 999 not found
+INFO 2025-12-26 23:16:54,559 database Database connection established successfully
+INFO 2025-12-26 23:16:54,667 database Database connection established successfully
+INFO 2025-12-26 23:16:54,669 database Database initialized successfully
+INFO 2025-12-26 23:16:54,670 database Database connection established successfully
+INFO 2025-12-26 23:16:54,796 database Database connection established successfully
+INFO 2025-12-26 23:16:54,893 database Task created successfully with ID: 63
+INFO 2025-12-26 23:16:54,897 database Database connection established successfully
+INFO 2025-12-26 23:16:55,005 database Task with ID 63 deleted successfully
+INFO 2025-12-26 23:16:55,005 views Task 63 deleted successfully via API
+INFO 2025-12-26 23:16:55,008 database Database connection established successfully
+WARNING 2025-12-26 23:16:55,009 database Task with ID 63 not found
+INFO 2025-12-26 23:16:55,011 database Database connection established successfully
+INFO 2025-12-26 23:16:55,122 database Database connection established successfully
+INFO 2025-12-26 23:16:55,123 database Database initialized successfully
+INFO 2025-12-26 23:16:55,123 database Database connection established successfully
+INFO 2025-12-26 23:16:55,233 database Database connection established successfully
+WARNING 2025-12-26 23:16:55,234 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 23:16:55,234 views Delete failed: Task 999 not found
+INFO 2025-12-26 23:16:55,239 database Database connection established successfully
+INFO 2025-12-26 23:16:55,343 database Database connection established successfully
+INFO 2025-12-26 23:16:55,345 database Database initialized successfully
+INFO 2025-12-26 23:16:55,345 database Database connection established successfully
+INFO 2025-12-26 23:16:55,454 database Database connection established successfully
+INFO 2025-12-26 23:16:55,456 database Database connection established successfully
+INFO 2025-12-26 23:16:55,577 database Database connection established successfully
+INFO 2025-12-26 23:16:55,578 database Database initialized successfully
+INFO 2025-12-26 23:16:55,578 database Database connection established successfully
+INFO 2025-12-26 23:16:55,686 database Database connection established successfully
+INFO 2025-12-26 23:16:55,783 database Task created successfully with ID: 64
+INFO 2025-12-26 23:16:55,786 database Database connection established successfully
+INFO 2025-12-26 23:16:55,787 database Retrieved task with ID: 64
+INFO 2025-12-26 23:16:55,790 database Database connection established successfully
+INFO 2025-12-26 23:16:55,897 database Database connection established successfully
+INFO 2025-12-26 23:16:55,899 database Database initialized successfully
+INFO 2025-12-26 23:16:55,899 database Database connection established successfully
+INFO 2025-12-26 23:16:56,008 database Database connection established successfully
+INFO 2025-12-26 23:16:56,104 database Task created successfully with ID: 65
+INFO 2025-12-26 23:16:56,106 database Database connection established successfully
+INFO 2025-12-26 23:16:56,107 database Database connection established successfully
+INFO 2025-12-26 23:16:56,108 database Retrieved task with ID: 65
+INFO 2025-12-26 23:16:56,204 database Task with ID 65 updated successfully
+INFO 2025-12-26 23:16:56,207 database Database connection established successfully
+INFO 2025-12-26 23:16:56,208 database Retrieved task with ID: 65
+INFO 2025-12-26 23:16:56,210 database Database connection established successfully
+INFO 2025-12-26 23:16:56,322 database Database connection established successfully
+INFO 2025-12-26 23:16:56,323 database Database initialized successfully
+INFO 2025-12-26 23:16:56,324 database Database connection established successfully
+INFO 2025-12-26 23:16:56,431 database Database connection established successfully
+INFO 2025-12-26 23:16:56,527 database Task created successfully with ID: 66
+INFO 2025-12-26 23:16:56,531 database Database connection established successfully
+INFO 2025-12-26 23:16:56,627 database Task with ID 66 deleted successfully
+INFO 2025-12-26 23:16:56,629 database Database connection established successfully
+WARNING 2025-12-26 23:16:56,630 database Task with ID 66 not found
+INFO 2025-12-26 23:16:56,632 database Database connection established successfully
+INFO 2025-12-26 23:16:56,732 database Database connection established successfully
+INFO 2025-12-26 23:16:56,733 database Database initialized successfully
+INFO 2025-12-26 23:16:56,734 database Database connection established successfully
+INFO 2025-12-26 23:16:56,855 database Database connection established successfully
+INFO 2025-12-26 23:16:56,856 database Retrieved 0 tasks
+INFO 2025-12-26 23:16:56,857 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:16:57,005 database Database connection established successfully
+INFO 2025-12-26 23:16:57,122 database Database connection established successfully
+INFO 2025-12-26 23:16:57,123 database Database initialized successfully
+INFO 2025-12-26 23:16:57,124 database Database connection established successfully
+INFO 2025-12-26 23:16:57,241 views Add task page loaded
+INFO 2025-12-26 23:16:57,296 database Database connection established successfully
+INFO 2025-12-26 23:17:07,099 database Database connection established successfully
+INFO 2025-12-26 23:17:07,100 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:07,101 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:08,438 database Database connection established successfully
+INFO 2025-12-26 23:17:08,440 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:08,441 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:09,364 database Database connection established successfully
+INFO 2025-12-26 23:17:09,365 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:09,366 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:09,522 database Database connection established successfully
+INFO 2025-12-26 23:17:09,523 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:09,524 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:09,750 database Database connection established successfully
+INFO 2025-12-26 23:17:09,752 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:09,753 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:11,316 database Database connection established successfully
+INFO 2025-12-26 23:17:11,318 database Retrieved 0 tasks
+INFO 2025-12-26 23:17:11,318 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:17:13,613 views Add task page loaded
+INFO 2025-12-26 23:25:56,661 database Database connection established successfully
+INFO 2025-12-26 23:25:56,663 database Database initialized successfully
+INFO 2025-12-26 23:25:56,860 database Database connection established successfully
+INFO 2025-12-26 23:25:56,861 database Database initialized successfully
+INFO 2025-12-26 23:25:56,862 database Database connection established successfully
+INFO 2025-12-26 23:25:57,298 database Database connection established successfully
+INFO 2025-12-26 23:25:57,407 database Task created successfully with ID: 67
+INFO 2025-12-26 23:25:57,410 database Database connection established successfully
+INFO 2025-12-26 23:25:57,411 database Retrieved task with ID: 67
+INFO 2025-12-26 23:25:57,412 views Task created successfully via API: ID 67
+INFO 2025-12-26 23:25:57,415 database Database connection established successfully
+INFO 2025-12-26 23:25:57,536 database Database connection established successfully
+INFO 2025-12-26 23:25:57,537 database Database initialized successfully
+INFO 2025-12-26 23:25:57,538 database Database connection established successfully
+WARNING 2025-12-26 23:25:57,655 views Task creation failed: Title is required
+INFO 2025-12-26 23:25:57,662 database Database connection established successfully
+INFO 2025-12-26 23:25:57,780 database Database connection established successfully
+INFO 2025-12-26 23:25:57,781 database Database initialized successfully
+INFO 2025-12-26 23:25:57,782 database Database connection established successfully
+ERROR 2025-12-26 23:25:57,899 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 23:25:57,905 database Database connection established successfully
+INFO 2025-12-26 23:25:58,102 database Database connection established successfully
+INFO 2025-12-26 23:25:58,103 database Database initialized successfully
+INFO 2025-12-26 23:25:58,104 database Database connection established successfully
+INFO 2025-12-26 23:25:58,223 database Database connection established successfully
+INFO 2025-12-26 23:25:58,225 database Retrieved 0 tasks
+INFO 2025-12-26 23:25:58,225 views Retrieved 0 tasks via API
+INFO 2025-12-26 23:25:58,228 database Database connection established successfully
+INFO 2025-12-26 23:25:58,346 database Database connection established successfully
+INFO 2025-12-26 23:25:58,348 database Database initialized successfully
+INFO 2025-12-26 23:25:58,349 database Database connection established successfully
+INFO 2025-12-26 23:25:58,467 database Database connection established successfully
+INFO 2025-12-26 23:25:58,574 database Task created successfully with ID: 68
+INFO 2025-12-26 23:25:58,577 database Database connection established successfully
+INFO 2025-12-26 23:25:58,685 database Task created successfully with ID: 69
+INFO 2025-12-26 23:25:58,690 database Database connection established successfully
+INFO 2025-12-26 23:25:58,692 database Retrieved 2 tasks
+INFO 2025-12-26 23:25:58,692 views Retrieved 2 tasks via API
+INFO 2025-12-26 23:25:58,696 database Database connection established successfully
+INFO 2025-12-26 23:25:58,803 database Database connection established successfully
+INFO 2025-12-26 23:25:58,805 database Database initialized successfully
+INFO 2025-12-26 23:25:58,806 database Database connection established successfully
+INFO 2025-12-26 23:25:58,912 database Database connection established successfully
+INFO 2025-12-26 23:25:59,019 database Task created successfully with ID: 70
+INFO 2025-12-26 23:25:59,023 database Database connection established successfully
+INFO 2025-12-26 23:25:59,024 database Retrieved task with ID: 70
+INFO 2025-12-26 23:25:59,024 views Retrieved task 70 via API
+INFO 2025-12-26 23:25:59,027 database Database connection established successfully
+INFO 2025-12-26 23:25:59,136 database Database connection established successfully
+INFO 2025-12-26 23:25:59,137 database Database initialized successfully
+INFO 2025-12-26 23:25:59,138 database Database connection established successfully
+INFO 2025-12-26 23:25:59,248 database Database connection established successfully
+WARNING 2025-12-26 23:25:59,250 database Task with ID 999 not found
+WARNING 2025-12-26 23:25:59,251 views Task 999 not found via API
+INFO 2025-12-26 23:25:59,254 database Database connection established successfully
+INFO 2025-12-26 23:25:59,372 database Database connection established successfully
+INFO 2025-12-26 23:25:59,374 database Database initialized successfully
+INFO 2025-12-26 23:25:59,375 database Database connection established successfully
+INFO 2025-12-26 23:25:59,492 database Database connection established successfully
+INFO 2025-12-26 23:25:59,596 database Task created successfully with ID: 71
+INFO 2025-12-26 23:25:59,602 database Database connection established successfully
+INFO 2025-12-26 23:25:59,604 database Retrieved task with ID: 71
+INFO 2025-12-26 23:25:59,605 database Database connection established successfully
+INFO 2025-12-26 23:25:59,605 database Database connection established successfully
+INFO 2025-12-26 23:25:59,607 database Retrieved task with ID: 71
+INFO 2025-12-26 23:25:59,708 database Task with ID 71 updated successfully
+INFO 2025-12-26 23:25:59,713 database Database connection established successfully
+INFO 2025-12-26 23:25:59,715 database Retrieved task with ID: 71
+INFO 2025-12-26 23:25:59,716 views Task 71 updated successfully via API
+INFO 2025-12-26 23:25:59,720 database Database connection established successfully
+INFO 2025-12-26 23:25:59,825 database Database connection established successfully
+INFO 2025-12-26 23:25:59,826 database Database initialized successfully
+INFO 2025-12-26 23:25:59,827 database Database connection established successfully
+INFO 2025-12-26 23:25:59,934 database Database connection established successfully
+INFO 2025-12-26 23:26:00,041 database Task created successfully with ID: 72
+INFO 2025-12-26 23:26:00,046 database Database connection established successfully
+INFO 2025-12-26 23:26:00,048 database Retrieved task with ID: 72
+INFO 2025-12-26 23:26:00,049 database Database connection established successfully
+INFO 2025-12-26 23:26:00,050 database Database connection established successfully
+INFO 2025-12-26 23:26:00,051 database Retrieved task with ID: 72
+INFO 2025-12-26 23:26:00,162 database Task with ID 72 updated successfully
+INFO 2025-12-26 23:26:00,166 database Database connection established successfully
+INFO 2025-12-26 23:26:00,167 database Retrieved task with ID: 72
+INFO 2025-12-26 23:26:00,167 views Task 72 updated successfully via API
+INFO 2025-12-26 23:26:00,171 database Database connection established successfully
+INFO 2025-12-26 23:26:00,336 database Database connection established successfully
+INFO 2025-12-26 23:26:00,337 database Database initialized successfully
+INFO 2025-12-26 23:26:00,338 database Database connection established successfully
+INFO 2025-12-26 23:26:00,446 database Database connection established successfully
+WARNING 2025-12-26 23:26:00,448 database Task with ID 999 not found
+WARNING 2025-12-26 23:26:00,448 views Update failed: Task 999 not found
+INFO 2025-12-26 23:26:00,452 database Database connection established successfully
+INFO 2025-12-26 23:26:00,561 database Database connection established successfully
+INFO 2025-12-26 23:26:00,562 database Database initialized successfully
+INFO 2025-12-26 23:26:00,563 database Database connection established successfully
+INFO 2025-12-26 23:26:00,667 database Database connection established successfully
+INFO 2025-12-26 23:26:00,752 database Task created successfully with ID: 73
+INFO 2025-12-26 23:26:00,757 database Database connection established successfully
+INFO 2025-12-26 23:26:00,863 database Task with ID 73 deleted successfully
+INFO 2025-12-26 23:26:00,863 views Task 73 deleted successfully via API
+INFO 2025-12-26 23:26:00,866 database Database connection established successfully
+WARNING 2025-12-26 23:26:00,867 database Task with ID 73 not found
+INFO 2025-12-26 23:26:00,870 database Database connection established successfully
+INFO 2025-12-26 23:26:00,990 database Database connection established successfully
+INFO 2025-12-26 23:26:00,992 database Database initialized successfully
+INFO 2025-12-26 23:26:00,992 database Database connection established successfully
+INFO 2025-12-26 23:26:01,105 database Database connection established successfully
+WARNING 2025-12-26 23:26:01,107 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 23:26:01,108 views Delete failed: Task 999 not found
+INFO 2025-12-26 23:26:01,113 database Database connection established successfully
+INFO 2025-12-26 23:26:01,224 database Database connection established successfully
+INFO 2025-12-26 23:26:01,225 database Database initialized successfully
+INFO 2025-12-26 23:26:01,226 database Database connection established successfully
+INFO 2025-12-26 23:26:01,334 database Database connection established successfully
+INFO 2025-12-26 23:26:01,338 database Database connection established successfully
+INFO 2025-12-26 23:26:01,493 database Database connection established successfully
+INFO 2025-12-26 23:26:01,494 database Database initialized successfully
+INFO 2025-12-26 23:26:01,495 database Database connection established successfully
+INFO 2025-12-26 23:26:01,613 database Database connection established successfully
+INFO 2025-12-26 23:26:01,730 database Task created successfully with ID: 74
+INFO 2025-12-26 23:26:01,735 database Database connection established successfully
+INFO 2025-12-26 23:26:01,737 database Retrieved task with ID: 74
+INFO 2025-12-26 23:26:01,741 database Database connection established successfully
+INFO 2025-12-26 23:26:01,848 database Database connection established successfully
+INFO 2025-12-26 23:26:01,850 database Database initialized successfully
+INFO 2025-12-26 23:26:01,851 database Database connection established successfully
+INFO 2025-12-26 23:26:01,956 database Database connection established successfully
+INFO 2025-12-26 23:26:02,063 database Task created successfully with ID: 75
+INFO 2025-12-26 23:26:02,066 database Database connection established successfully
+INFO 2025-12-26 23:26:02,066 database Database connection established successfully
+INFO 2025-12-26 23:26:02,067 database Retrieved task with ID: 75
+INFO 2025-12-26 23:26:02,163 database Task with ID 75 updated successfully
+INFO 2025-12-26 23:26:02,167 database Database connection established successfully
+INFO 2025-12-26 23:26:02,168 database Retrieved task with ID: 75
+INFO 2025-12-26 23:26:02,170 database Database connection established successfully
+INFO 2025-12-26 23:26:02,291 database Database connection established successfully
+INFO 2025-12-26 23:26:02,292 database Database initialized successfully
+INFO 2025-12-26 23:26:02,293 database Database connection established successfully
+INFO 2025-12-26 23:26:02,400 database Database connection established successfully
+INFO 2025-12-26 23:26:02,496 database Task created successfully with ID: 76
+INFO 2025-12-26 23:26:02,499 database Database connection established successfully
+INFO 2025-12-26 23:26:02,597 database Task with ID 76 deleted successfully
+INFO 2025-12-26 23:26:02,600 database Database connection established successfully
+WARNING 2025-12-26 23:26:02,602 database Task with ID 76 not found
+INFO 2025-12-26 23:26:02,605 database Database connection established successfully
+INFO 2025-12-26 23:26:02,728 database Database connection established successfully
+INFO 2025-12-26 23:26:02,729 database Database initialized successfully
+INFO 2025-12-26 23:26:02,730 database Database connection established successfully
+INFO 2025-12-26 23:26:02,848 database Database connection established successfully
+INFO 2025-12-26 23:26:02,849 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:02,850 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:02,917 database Database connection established successfully
+INFO 2025-12-26 23:26:03,038 database Database connection established successfully
+INFO 2025-12-26 23:26:03,039 database Database initialized successfully
+INFO 2025-12-26 23:26:03,040 database Database connection established successfully
+INFO 2025-12-26 23:26:03,166 views Add task page loaded
+INFO 2025-12-26 23:26:03,174 database Database connection established successfully
+INFO 2025-12-26 23:26:29,893 database Database connection established successfully
+INFO 2025-12-26 23:26:29,895 database Database initialized successfully
+INFO 2025-12-26 23:26:31,205 database Database connection established successfully
+INFO 2025-12-26 23:26:31,208 database Database initialized successfully
+INFO 2025-12-26 23:26:33,492 database Database connection established successfully
+INFO 2025-12-26 23:26:33,495 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:33,496 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:38,910 database Database connection established successfully
+INFO 2025-12-26 23:26:38,911 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:38,912 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:40,565 database Database connection established successfully
+INFO 2025-12-26 23:26:40,572 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:40,583 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:50,608 database Database connection established successfully
+INFO 2025-12-26 23:26:50,610 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:50,611 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:55,980 database Database connection established successfully
+INFO 2025-12-26 23:26:55,982 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:55,983 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:56,597 database Database connection established successfully
+INFO 2025-12-26 23:26:56,599 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:56,601 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:26:56,811 database Database connection established successfully
+INFO 2025-12-26 23:26:56,813 database Retrieved 0 tasks
+INFO 2025-12-26 23:26:56,814 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:27:06,407 database Database connection established successfully
+INFO 2025-12-26 23:27:06,409 database Database initialized successfully
+INFO 2025-12-26 23:27:11,945 database Database connection established successfully
+INFO 2025-12-26 23:27:11,948 database Database initialized successfully
+INFO 2025-12-26 23:27:13,368 database Database connection established successfully
+INFO 2025-12-26 23:27:13,370 database Database initialized successfully
+INFO 2025-12-26 23:27:15,632 database Database connection established successfully
+INFO 2025-12-26 23:27:15,633 database Retrieved 0 tasks
+INFO 2025-12-26 23:27:15,634 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:28:30,286 views Add task page loaded
+INFO 2025-12-26 23:29:24,735 database Database connection established successfully
+INFO 2025-12-26 23:29:25,206 database Task created successfully with ID: 77
+INFO 2025-12-26 23:29:25,210 database Database connection established successfully
+INFO 2025-12-26 23:29:25,211 database Retrieved task with ID: 77
+INFO 2025-12-26 23:29:25,212 views Task created successfully via API: ID 77
+INFO 2025-12-26 23:29:46,855 database Database connection established successfully
+INFO 2025-12-26 23:29:46,861 database Retrieved 1 tasks
+INFO 2025-12-26 23:29:46,863 views Index page loaded with 1 tasks
+INFO 2025-12-26 23:30:13,239 database Database connection established successfully
+INFO 2025-12-26 23:30:13,241 database Database initialized successfully
+INFO 2025-12-26 23:30:13,457 database Database connection established successfully
+INFO 2025-12-26 23:30:13,459 database Database initialized successfully
+INFO 2025-12-26 23:30:13,459 database Database connection established successfully
+INFO 2025-12-26 23:30:13,644 database Database connection established successfully
+INFO 2025-12-26 23:30:13,752 database Task created successfully with ID: 78
+INFO 2025-12-26 23:30:13,755 database Database connection established successfully
+INFO 2025-12-26 23:30:13,756 database Retrieved task with ID: 78
+INFO 2025-12-26 23:30:13,756 views Task created successfully via API: ID 78
+INFO 2025-12-26 23:30:13,760 database Database connection established successfully
+INFO 2025-12-26 23:30:13,882 database Database connection established successfully
+INFO 2025-12-26 23:30:13,883 database Database initialized successfully
+INFO 2025-12-26 23:30:13,884 database Database connection established successfully
+WARNING 2025-12-26 23:30:14,032 views Task creation failed: Title is required
+INFO 2025-12-26 23:30:14,039 database Database connection established successfully
+INFO 2025-12-26 23:30:14,158 database Database connection established successfully
+INFO 2025-12-26 23:30:14,159 database Database initialized successfully
+INFO 2025-12-26 23:30:14,160 database Database connection established successfully
+ERROR 2025-12-26 23:30:14,256 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 23:30:14,262 database Database connection established successfully
+INFO 2025-12-26 23:30:14,437 database Database connection established successfully
+INFO 2025-12-26 23:30:14,439 database Database initialized successfully
+INFO 2025-12-26 23:30:14,440 database Database connection established successfully
+INFO 2025-12-26 23:30:14,560 database Database connection established successfully
+INFO 2025-12-26 23:30:14,561 database Retrieved 0 tasks
+INFO 2025-12-26 23:30:14,562 views Retrieved 0 tasks via API
+INFO 2025-12-26 23:30:14,566 database Database connection established successfully
+INFO 2025-12-26 23:30:14,683 database Database connection established successfully
+INFO 2025-12-26 23:30:14,684 database Database initialized successfully
+INFO 2025-12-26 23:30:14,685 database Database connection established successfully
+INFO 2025-12-26 23:30:14,802 database Database connection established successfully
+INFO 2025-12-26 23:30:14,920 database Task created successfully with ID: 79
+INFO 2025-12-26 23:30:14,925 database Database connection established successfully
+INFO 2025-12-26 23:30:15,041 database Task created successfully with ID: 80
+INFO 2025-12-26 23:30:15,047 database Database connection established successfully
+INFO 2025-12-26 23:30:15,049 database Retrieved 2 tasks
+INFO 2025-12-26 23:30:15,050 views Retrieved 2 tasks via API
+INFO 2025-12-26 23:30:15,054 database Database connection established successfully
+INFO 2025-12-26 23:30:15,160 database Database connection established successfully
+INFO 2025-12-26 23:30:15,162 database Database initialized successfully
+INFO 2025-12-26 23:30:15,163 database Database connection established successfully
+INFO 2025-12-26 23:30:15,281 database Database connection established successfully
+INFO 2025-12-26 23:30:15,386 database Task created successfully with ID: 81
+INFO 2025-12-26 23:30:15,391 database Database connection established successfully
+INFO 2025-12-26 23:30:15,393 database Retrieved task with ID: 81
+INFO 2025-12-26 23:30:15,393 views Retrieved task 81 via API
+INFO 2025-12-26 23:30:15,397 database Database connection established successfully
+INFO 2025-12-26 23:30:15,514 database Database connection established successfully
+INFO 2025-12-26 23:30:15,515 database Database initialized successfully
+INFO 2025-12-26 23:30:15,517 database Database connection established successfully
+INFO 2025-12-26 23:30:15,615 database Database connection established successfully
+WARNING 2025-12-26 23:30:15,616 database Task with ID 999 not found
+WARNING 2025-12-26 23:30:15,617 views Task 999 not found via API
+INFO 2025-12-26 23:30:15,621 database Database connection established successfully
+INFO 2025-12-26 23:30:15,727 database Database connection established successfully
+INFO 2025-12-26 23:30:15,728 database Database initialized successfully
+INFO 2025-12-26 23:30:15,729 database Database connection established successfully
+INFO 2025-12-26 23:30:15,835 database Database connection established successfully
+INFO 2025-12-26 23:30:15,942 database Task created successfully with ID: 82
+INFO 2025-12-26 23:30:15,947 database Database connection established successfully
+INFO 2025-12-26 23:30:15,949 database Retrieved task with ID: 82
+INFO 2025-12-26 23:30:15,950 database Database connection established successfully
+INFO 2025-12-26 23:30:15,951 database Database connection established successfully
+INFO 2025-12-26 23:30:15,953 database Retrieved task with ID: 82
+INFO 2025-12-26 23:30:16,053 database Task with ID 82 updated successfully
+INFO 2025-12-26 23:30:16,057 database Database connection established successfully
+INFO 2025-12-26 23:30:16,059 database Retrieved task with ID: 82
+INFO 2025-12-26 23:30:16,060 views Task 82 updated successfully via API
+INFO 2025-12-26 23:30:16,072 database Database connection established successfully
+INFO 2025-12-26 23:30:16,184 database Database connection established successfully
+INFO 2025-12-26 23:30:16,185 database Database initialized successfully
+INFO 2025-12-26 23:30:16,186 database Database connection established successfully
+INFO 2025-12-26 23:30:16,292 database Database connection established successfully
+INFO 2025-12-26 23:30:16,398 database Task created successfully with ID: 83
+INFO 2025-12-26 23:30:16,403 database Database connection established successfully
+INFO 2025-12-26 23:30:16,405 database Retrieved task with ID: 83
+INFO 2025-12-26 23:30:16,406 database Database connection established successfully
+INFO 2025-12-26 23:30:16,407 database Database connection established successfully
+INFO 2025-12-26 23:30:16,408 database Retrieved task with ID: 83
+INFO 2025-12-26 23:30:16,508 database Task with ID 83 updated successfully
+INFO 2025-12-26 23:30:16,512 database Database connection established successfully
+INFO 2025-12-26 23:30:16,513 database Retrieved task with ID: 83
+INFO 2025-12-26 23:30:16,513 views Task 83 updated successfully via API
+INFO 2025-12-26 23:30:16,516 database Database connection established successfully
+INFO 2025-12-26 23:30:16,628 database Database connection established successfully
+INFO 2025-12-26 23:30:16,630 database Database initialized successfully
+INFO 2025-12-26 23:30:16,631 database Database connection established successfully
+INFO 2025-12-26 23:30:16,748 database Database connection established successfully
+WARNING 2025-12-26 23:30:16,750 database Task with ID 999 not found
+WARNING 2025-12-26 23:30:16,750 views Update failed: Task 999 not found
+INFO 2025-12-26 23:30:16,754 database Database connection established successfully
+INFO 2025-12-26 23:30:16,859 database Database connection established successfully
+INFO 2025-12-26 23:30:16,861 database Database initialized successfully
+INFO 2025-12-26 23:30:16,862 database Database connection established successfully
+INFO 2025-12-26 23:30:16,957 database Database connection established successfully
+INFO 2025-12-26 23:30:17,064 database Task created successfully with ID: 84
+INFO 2025-12-26 23:30:17,070 database Database connection established successfully
+INFO 2025-12-26 23:30:17,176 database Task with ID 84 deleted successfully
+INFO 2025-12-26 23:30:17,176 views Task 84 deleted successfully via API
+INFO 2025-12-26 23:30:17,180 database Database connection established successfully
+WARNING 2025-12-26 23:30:17,181 database Task with ID 84 not found
+INFO 2025-12-26 23:30:17,184 database Database connection established successfully
+INFO 2025-12-26 23:30:17,293 database Database connection established successfully
+INFO 2025-12-26 23:30:17,295 database Database initialized successfully
+INFO 2025-12-26 23:30:17,296 database Database connection established successfully
+INFO 2025-12-26 23:30:17,404 database Database connection established successfully
+WARNING 2025-12-26 23:30:17,405 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 23:30:17,406 views Delete failed: Task 999 not found
+INFO 2025-12-26 23:30:17,410 database Database connection established successfully
+INFO 2025-12-26 23:30:17,530 database Database connection established successfully
+INFO 2025-12-26 23:30:17,532 database Database initialized successfully
+INFO 2025-12-26 23:30:17,533 database Database connection established successfully
+INFO 2025-12-26 23:30:17,635 database Database connection established successfully
+INFO 2025-12-26 23:30:17,639 database Database connection established successfully
+INFO 2025-12-26 23:30:17,750 database Database connection established successfully
+INFO 2025-12-26 23:30:17,752 database Database initialized successfully
+INFO 2025-12-26 23:30:17,753 database Database connection established successfully
+INFO 2025-12-26 23:30:17,857 database Database connection established successfully
+INFO 2025-12-26 23:30:17,964 database Task created successfully with ID: 85
+INFO 2025-12-26 23:30:17,967 database Database connection established successfully
+INFO 2025-12-26 23:30:17,968 database Retrieved task with ID: 85
+INFO 2025-12-26 23:30:17,970 database Database connection established successfully
+INFO 2025-12-26 23:30:18,082 database Database connection established successfully
+INFO 2025-12-26 23:30:18,083 database Database initialized successfully
+INFO 2025-12-26 23:30:18,084 database Database connection established successfully
+INFO 2025-12-26 23:30:18,189 database Database connection established successfully
+INFO 2025-12-26 23:30:18,286 database Task created successfully with ID: 86
+INFO 2025-12-26 23:30:18,290 database Database connection established successfully
+INFO 2025-12-26 23:30:18,291 database Database connection established successfully
+INFO 2025-12-26 23:30:18,292 database Retrieved task with ID: 86
+INFO 2025-12-26 23:30:18,396 database Task with ID 86 updated successfully
+INFO 2025-12-26 23:30:18,400 database Database connection established successfully
+INFO 2025-12-26 23:30:18,401 database Retrieved task with ID: 86
+INFO 2025-12-26 23:30:18,404 database Database connection established successfully
+INFO 2025-12-26 23:30:18,515 database Database connection established successfully
+INFO 2025-12-26 23:30:18,516 database Database initialized successfully
+INFO 2025-12-26 23:30:18,518 database Database connection established successfully
+INFO 2025-12-26 23:30:18,634 database Database connection established successfully
+INFO 2025-12-26 23:30:18,730 database Task created successfully with ID: 87
+INFO 2025-12-26 23:30:18,734 database Database connection established successfully
+INFO 2025-12-26 23:30:18,841 database Task with ID 87 deleted successfully
+INFO 2025-12-26 23:30:18,845 database Database connection established successfully
+WARNING 2025-12-26 23:30:18,846 database Task with ID 87 not found
+INFO 2025-12-26 23:30:18,849 database Database connection established successfully
+INFO 2025-12-26 23:30:18,983 database Database connection established successfully
+INFO 2025-12-26 23:30:18,985 database Database initialized successfully
+INFO 2025-12-26 23:30:18,986 database Database connection established successfully
+INFO 2025-12-26 23:30:19,105 database Database connection established successfully
+INFO 2025-12-26 23:30:19,107 database Retrieved 0 tasks
+INFO 2025-12-26 23:30:19,108 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:30:19,190 database Database connection established successfully
+INFO 2025-12-26 23:30:19,322 database Database connection established successfully
+INFO 2025-12-26 23:30:19,324 database Database initialized successfully
+INFO 2025-12-26 23:30:19,325 database Database connection established successfully
+INFO 2025-12-26 23:30:19,434 views Add task page loaded
+INFO 2025-12-26 23:30:19,442 database Database connection established successfully
+INFO 2025-12-26 23:30:40,232 database Database connection established successfully
+INFO 2025-12-26 23:30:40,234 database Database initialized successfully
+INFO 2025-12-26 23:30:42,017 database Database connection established successfully
+INFO 2025-12-26 23:30:42,022 database Database initialized successfully
+INFO 2025-12-26 23:30:44,802 database Database connection established successfully
+INFO 2025-12-26 23:30:44,806 database Retrieved 0 tasks
+INFO 2025-12-26 23:30:44,808 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:30:57,106 views Add task page loaded
+INFO 2025-12-26 23:31:19,211 database Database connection established successfully
+INFO 2025-12-26 23:31:19,344 database Task created successfully with ID: 88
+INFO 2025-12-26 23:31:19,350 database Database connection established successfully
+INFO 2025-12-26 23:31:19,351 database Retrieved task with ID: 88
+INFO 2025-12-26 23:31:19,352 views Task created successfully via API: ID 88
+INFO 2025-12-26 23:31:21,311 database Database connection established successfully
+INFO 2025-12-26 23:31:21,313 database Retrieved 1 tasks
+INFO 2025-12-26 23:31:21,314 views Index page loaded with 1 tasks
+INFO 2025-12-26 23:31:34,315 database Database connection established successfully
+INFO 2025-12-26 23:31:34,317 database Database initialized successfully
+INFO 2025-12-26 23:32:05,362 database Database connection established successfully
+INFO 2025-12-26 23:32:05,364 database Database initialized successfully
+INFO 2025-12-26 23:32:22,046 database Database connection established successfully
+INFO 2025-12-26 23:32:22,047 database Database initialized successfully
+INFO 2025-12-26 23:32:32,799 database Database connection established successfully
+INFO 2025-12-26 23:32:32,801 database Database initialized successfully
+INFO 2025-12-26 23:32:39,152 database Database connection established successfully
+INFO 2025-12-26 23:32:39,154 database Database initialized successfully
+INFO 2025-12-26 23:32:40,471 database Database connection established successfully
+INFO 2025-12-26 23:32:40,473 database Database initialized successfully
+INFO 2025-12-26 23:32:48,540 database Database connection established successfully
+INFO 2025-12-26 23:32:48,546 database Retrieved 1 tasks
+INFO 2025-12-26 23:32:48,548 views Index page loaded with 1 tasks
+INFO 2025-12-26 23:32:58,117 views Add task page loaded
+INFO 2025-12-26 23:33:11,662 database Database connection established successfully
+INFO 2025-12-26 23:33:11,793 database Task created successfully with ID: 89
+INFO 2025-12-26 23:33:11,798 database Database connection established successfully
+INFO 2025-12-26 23:33:11,800 database Retrieved task with ID: 89
+INFO 2025-12-26 23:33:11,801 views Task created successfully via API: ID 89
+INFO 2025-12-26 23:33:13,696 database Database connection established successfully
+INFO 2025-12-26 23:33:13,697 database Retrieved 2 tasks
+INFO 2025-12-26 23:33:13,698 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:33:18,069 database Database connection established successfully
+INFO 2025-12-26 23:33:18,071 database Retrieved task with ID: 88
+INFO 2025-12-26 23:33:18,072 views Edit task page loaded for task 88
+INFO 2025-12-26 23:33:23,150 database Database connection established successfully
+INFO 2025-12-26 23:33:23,152 database Retrieved task with ID: 88
+INFO 2025-12-26 23:33:23,153 database Database connection established successfully
+INFO 2025-12-26 23:33:23,154 database Database connection established successfully
+INFO 2025-12-26 23:33:23,155 database Retrieved task with ID: 88
+INFO 2025-12-26 23:33:23,284 database Task with ID 88 updated successfully
+INFO 2025-12-26 23:33:23,288 database Database connection established successfully
+INFO 2025-12-26 23:33:23,290 database Retrieved task with ID: 88
+INFO 2025-12-26 23:33:23,290 views Task 88 updated successfully via API
+INFO 2025-12-26 23:33:24,999 database Database connection established successfully
+INFO 2025-12-26 23:33:25,001 database Retrieved 2 tasks
+INFO 2025-12-26 23:33:25,002 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:33:41,370 database Database connection established successfully
+INFO 2025-12-26 23:33:41,372 database Retrieved 2 tasks
+INFO 2025-12-26 23:33:41,373 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:33:42,601 database Database connection established successfully
+INFO 2025-12-26 23:33:42,603 database Retrieved 2 tasks
+INFO 2025-12-26 23:33:42,603 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:33:49,585 database Database connection established successfully
+INFO 2025-12-26 23:33:49,587 database Database initialized successfully
+INFO 2025-12-26 23:33:50,904 database Database connection established successfully
+INFO 2025-12-26 23:33:50,907 database Database initialized successfully
+INFO 2025-12-26 23:33:54,344 database Database connection established successfully
+INFO 2025-12-26 23:33:54,347 database Retrieved 2 tasks
+INFO 2025-12-26 23:33:54,350 views Index page loaded with 2 tasks
+INFO 2025-12-26 23:34:17,523 database Database connection established successfully
+INFO 2025-12-26 23:34:17,525 database Database initialized successfully
+INFO 2025-12-26 23:34:17,681 database Database connection established successfully
+INFO 2025-12-26 23:34:17,682 database Database initialized successfully
+INFO 2025-12-26 23:34:17,683 database Database connection established successfully
+INFO 2025-12-26 23:34:17,859 database Database connection established successfully
+INFO 2025-12-26 23:34:17,974 database Task created successfully with ID: 90
+INFO 2025-12-26 23:34:17,977 database Database connection established successfully
+INFO 2025-12-26 23:34:17,978 database Retrieved task with ID: 90
+INFO 2025-12-26 23:34:17,979 views Task created successfully via API: ID 90
+INFO 2025-12-26 23:34:17,982 database Database connection established successfully
+INFO 2025-12-26 23:34:18,102 database Database connection established successfully
+INFO 2025-12-26 23:34:18,103 database Database initialized successfully
+INFO 2025-12-26 23:34:18,104 database Database connection established successfully
+WARNING 2025-12-26 23:34:18,221 views Task creation failed: Title is required
+INFO 2025-12-26 23:34:18,227 database Database connection established successfully
+INFO 2025-12-26 23:34:18,348 database Database connection established successfully
+INFO 2025-12-26 23:34:18,349 database Database initialized successfully
+INFO 2025-12-26 23:34:18,350 database Database connection established successfully
+ERROR 2025-12-26 23:34:18,466 views Invalid JSON in request: Expecting value: line 1 column 1 (char 0)
+INFO 2025-12-26 23:34:18,471 database Database connection established successfully
+INFO 2025-12-26 23:34:18,604 database Database connection established successfully
+INFO 2025-12-26 23:34:18,605 database Database initialized successfully
+INFO 2025-12-26 23:34:18,605 database Database connection established successfully
+INFO 2025-12-26 23:34:18,704 database Database connection established successfully
+INFO 2025-12-26 23:34:18,706 database Retrieved 0 tasks
+INFO 2025-12-26 23:34:18,707 views Retrieved 0 tasks via API
+INFO 2025-12-26 23:34:18,711 database Database connection established successfully
+INFO 2025-12-26 23:34:18,827 database Database connection established successfully
+INFO 2025-12-26 23:34:18,828 database Database initialized successfully
+INFO 2025-12-26 23:34:18,829 database Database connection established successfully
+INFO 2025-12-26 23:34:18,946 database Database connection established successfully
+INFO 2025-12-26 23:34:19,052 database Task created successfully with ID: 91
+INFO 2025-12-26 23:34:19,057 database Database connection established successfully
+INFO 2025-12-26 23:34:19,164 database Task created successfully with ID: 92
+INFO 2025-12-26 23:34:19,169 database Database connection established successfully
+INFO 2025-12-26 23:34:19,170 database Retrieved 2 tasks
+INFO 2025-12-26 23:34:19,171 views Retrieved 2 tasks via API
+INFO 2025-12-26 23:34:19,174 database Database connection established successfully
+INFO 2025-12-26 23:34:19,280 database Database connection established successfully
+INFO 2025-12-26 23:34:19,282 database Database initialized successfully
+INFO 2025-12-26 23:34:19,282 database Database connection established successfully
+INFO 2025-12-26 23:34:19,402 database Database connection established successfully
+INFO 2025-12-26 23:34:19,508 database Task created successfully with ID: 93
+INFO 2025-12-26 23:34:19,512 database Database connection established successfully
+INFO 2025-12-26 23:34:19,514 database Retrieved task with ID: 93
+INFO 2025-12-26 23:34:19,514 views Retrieved task 93 via API
+INFO 2025-12-26 23:34:19,518 database Database connection established successfully
+INFO 2025-12-26 23:34:19,625 database Database connection established successfully
+INFO 2025-12-26 23:34:19,626 database Database initialized successfully
+INFO 2025-12-26 23:34:19,626 database Database connection established successfully
+INFO 2025-12-26 23:34:19,736 database Database connection established successfully
+WARNING 2025-12-26 23:34:19,738 database Task with ID 999 not found
+WARNING 2025-12-26 23:34:19,739 views Task 999 not found via API
+INFO 2025-12-26 23:34:19,743 database Database connection established successfully
+INFO 2025-12-26 23:34:19,850 database Database connection established successfully
+INFO 2025-12-26 23:34:19,852 database Database initialized successfully
+INFO 2025-12-26 23:34:19,853 database Database connection established successfully
+INFO 2025-12-26 23:34:20,014 database Database connection established successfully
+INFO 2025-12-26 23:34:20,163 database Task created successfully with ID: 94
+INFO 2025-12-26 23:34:20,168 database Database connection established successfully
+INFO 2025-12-26 23:34:20,169 database Retrieved task with ID: 94
+INFO 2025-12-26 23:34:20,170 database Database connection established successfully
+INFO 2025-12-26 23:34:20,171 database Database connection established successfully
+INFO 2025-12-26 23:34:20,172 database Retrieved task with ID: 94
+INFO 2025-12-26 23:34:20,275 database Task with ID 94 updated successfully
+INFO 2025-12-26 23:34:20,279 database Database connection established successfully
+INFO 2025-12-26 23:34:20,280 database Retrieved task with ID: 94
+INFO 2025-12-26 23:34:20,281 views Task 94 updated successfully via API
+INFO 2025-12-26 23:34:20,286 database Database connection established successfully
+INFO 2025-12-26 23:34:20,394 database Database connection established successfully
+INFO 2025-12-26 23:34:20,396 database Database initialized successfully
+INFO 2025-12-26 23:34:20,397 database Database connection established successfully
+INFO 2025-12-26 23:34:20,501 database Database connection established successfully
+INFO 2025-12-26 23:34:20,607 database Task created successfully with ID: 95
+INFO 2025-12-26 23:34:20,612 database Database connection established successfully
+INFO 2025-12-26 23:34:20,614 database Retrieved task with ID: 95
+INFO 2025-12-26 23:34:20,614 database Database connection established successfully
+INFO 2025-12-26 23:34:20,615 database Database connection established successfully
+INFO 2025-12-26 23:34:20,616 database Retrieved task with ID: 95
+INFO 2025-12-26 23:34:20,720 database Task with ID 95 updated successfully
+INFO 2025-12-26 23:34:20,723 database Database connection established successfully
+INFO 2025-12-26 23:34:20,724 database Retrieved task with ID: 95
+INFO 2025-12-26 23:34:20,725 views Task 95 updated successfully via API
+INFO 2025-12-26 23:34:20,727 database Database connection established successfully
+INFO 2025-12-26 23:34:20,852 database Database connection established successfully
+INFO 2025-12-26 23:34:20,854 database Database initialized successfully
+INFO 2025-12-26 23:34:20,855 database Database connection established successfully
+INFO 2025-12-26 23:34:20,968 database Database connection established successfully
+WARNING 2025-12-26 23:34:20,969 database Task with ID 999 not found
+WARNING 2025-12-26 23:34:20,970 views Update failed: Task 999 not found
+INFO 2025-12-26 23:34:20,972 database Database connection established successfully
+INFO 2025-12-26 23:34:21,080 database Database connection established successfully
+INFO 2025-12-26 23:34:21,081 database Database initialized successfully
+INFO 2025-12-26 23:34:21,082 database Database connection established successfully
+INFO 2025-12-26 23:34:21,191 database Database connection established successfully
+INFO 2025-12-26 23:34:21,297 database Task created successfully with ID: 96
+INFO 2025-12-26 23:34:21,301 database Database connection established successfully
+INFO 2025-12-26 23:34:21,420 database Task with ID 96 deleted successfully
+INFO 2025-12-26 23:34:21,420 views Task 96 deleted successfully via API
+INFO 2025-12-26 23:34:21,423 database Database connection established successfully
+WARNING 2025-12-26 23:34:21,424 database Task with ID 96 not found
+INFO 2025-12-26 23:34:21,427 database Database connection established successfully
+INFO 2025-12-26 23:34:21,536 database Database connection established successfully
+INFO 2025-12-26 23:34:21,537 database Database initialized successfully
+INFO 2025-12-26 23:34:21,537 database Database connection established successfully
+INFO 2025-12-26 23:34:21,656 database Database connection established successfully
+WARNING 2025-12-26 23:34:21,657 database Task with ID 999 not found for deletion
+WARNING 2025-12-26 23:34:21,658 views Delete failed: Task 999 not found
+INFO 2025-12-26 23:34:21,661 database Database connection established successfully
+INFO 2025-12-26 23:34:21,769 database Database connection established successfully
+INFO 2025-12-26 23:34:21,771 database Database initialized successfully
+INFO 2025-12-26 23:34:21,771 database Database connection established successfully
+INFO 2025-12-26 23:34:21,940 database Database connection established successfully
+INFO 2025-12-26 23:34:21,948 database Database connection established successfully
+INFO 2025-12-26 23:34:22,058 database Database connection established successfully
+INFO 2025-12-26 23:34:22,060 database Database initialized successfully
+INFO 2025-12-26 23:34:22,060 database Database connection established successfully
+INFO 2025-12-26 23:34:22,167 database Database connection established successfully
+INFO 2025-12-26 23:34:22,263 database Task created successfully with ID: 97
+INFO 2025-12-26 23:34:22,267 database Database connection established successfully
+INFO 2025-12-26 23:34:22,268 database Retrieved task with ID: 97
+INFO 2025-12-26 23:34:22,271 database Database connection established successfully
+INFO 2025-12-26 23:34:22,380 database Database connection established successfully
+INFO 2025-12-26 23:34:22,381 database Database initialized successfully
+INFO 2025-12-26 23:34:22,382 database Database connection established successfully
+INFO 2025-12-26 23:34:22,500 database Database connection established successfully
+INFO 2025-12-26 23:34:22,597 database Task created successfully with ID: 98
+INFO 2025-12-26 23:34:22,600 database Database connection established successfully
+INFO 2025-12-26 23:34:22,601 database Database connection established successfully
+INFO 2025-12-26 23:34:22,602 database Retrieved task with ID: 98
+INFO 2025-12-26 23:34:22,697 database Task with ID 98 updated successfully
+INFO 2025-12-26 23:34:22,700 database Database connection established successfully
+INFO 2025-12-26 23:34:22,701 database Retrieved task with ID: 98
+INFO 2025-12-26 23:34:22,704 database Database connection established successfully
+INFO 2025-12-26 23:34:22,793 database Database connection established successfully
+INFO 2025-12-26 23:34:22,794 database Database initialized successfully
+INFO 2025-12-26 23:34:22,795 database Database connection established successfully
+INFO 2025-12-26 23:34:22,901 database Database connection established successfully
+INFO 2025-12-26 23:34:23,009 database Task created successfully with ID: 99
+INFO 2025-12-26 23:34:23,012 database Database connection established successfully
+INFO 2025-12-26 23:34:23,119 database Task with ID 99 deleted successfully
+INFO 2025-12-26 23:34:23,123 database Database connection established successfully
+WARNING 2025-12-26 23:34:23,124 database Task with ID 99 not found
+INFO 2025-12-26 23:34:23,128 database Database connection established successfully
+INFO 2025-12-26 23:34:23,250 database Database connection established successfully
+INFO 2025-12-26 23:34:23,251 database Database initialized successfully
+INFO 2025-12-26 23:34:23,252 database Database connection established successfully
+INFO 2025-12-26 23:34:23,369 database Database connection established successfully
+INFO 2025-12-26 23:34:23,371 database Retrieved 0 tasks
+INFO 2025-12-26 23:34:23,371 views Index page loaded with 0 tasks
+INFO 2025-12-26 23:34:23,443 database Database connection established successfully
+INFO 2025-12-26 23:34:23,561 database Database connection established successfully
+INFO 2025-12-26 23:34:23,562 database Database initialized successfully
+INFO 2025-12-26 23:34:23,563 database Database connection established successfully
+INFO 2025-12-26 23:34:23,678 views Add task page loaded
+INFO 2025-12-26 23:34:23,687 database Database connection established successfully
+INFO 2025-12-26 23:36:18,413 database Database connection established successfully
+INFO 2025-12-26 23:36:18,415 database Database initialized successfully
+INFO 2025-12-26 23:36:19,416 database Database connection established successfully
+INFO 2025-12-26 23:36:19,418 database Database initialized successfully
+INFO 2025-12-26 23:36:25,183 database Database connection established successfully
+INFO 2025-12-26 23:36:25,185 database Retrieved 0 tasks
+INFO 2025-12-26 23:36:25,185 views Index page loaded with 0 tasks
+INFO 2025-12-27 00:15:01,011 database Database connection established successfully
+INFO 2025-12-27 00:15:01,013 database Database initialized successfully
+INFO 2025-12-27 00:15:02,170 database Database connection established successfully
+INFO 2025-12-27 00:15:02,172 database Database initialized successfully
+INFO 2025-12-27 00:15:04,248 database Database connection established successfully
+INFO 2025-12-27 00:15:04,251 database Retrieved 0 tasks
+INFO 2025-12-27 00:15:04,252 views Index page loaded with 0 tasks
+INFO 2025-12-27 00:15:13,158 views Add task page loaded
+INFO 2025-12-27 00:16:24,012 database Database connection established successfully
+INFO 2025-12-27 00:16:24,404 database Task created successfully with ID: 100
+INFO 2025-12-27 00:16:24,407 database Database connection established successfully
+INFO 2025-12-27 00:16:24,408 database Retrieved task with ID: 100
+INFO 2025-12-27 00:16:24,409 views Task created successfully via API: ID 100
+INFO 2025-12-27 00:16:26,289 database Database connection established successfully
+INFO 2025-12-27 00:16:26,291 database Retrieved 1 tasks
+INFO 2025-12-27 00:16:26,292 views Index page loaded with 1 tasks
+INFO 2025-12-27 00:16:29,849 database Database connection established successfully
+INFO 2025-12-27 00:16:29,850 database Retrieved task with ID: 100
+INFO 2025-12-27 00:16:29,851 views Edit task page loaded for task 100
+INFO 2025-12-27 00:39:41,370 database Database connection established successfully
+INFO 2025-12-27 00:39:41,372 database Database initialized successfully
+INFO 2025-12-27 00:39:44,041 database Database connection established successfully
+INFO 2025-12-27 00:39:44,043 database Database initialized successfully
+INFO 2025-12-27 00:39:46,482 database Database connection established successfully
+INFO 2025-12-27 00:39:46,522 database Retrieved 1 tasks
+INFO 2025-12-27 00:39:46,523 views Index page loaded with 1 tasks
